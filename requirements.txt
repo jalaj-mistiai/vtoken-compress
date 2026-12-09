@@ -1,0 +1,25 @@
+# core -- needed everywhere, no GPU
+numpy>=1.24
+pytest>=7.4
+
+# figures
+matplotlib>=3.7
+
+# GPU box only: phase 0 check B, and phases 2+.
+# PIN THESE. The Qwen2.5-VL module layout moves between releases and a
+# mismatch produces plausible wrong numbers, not an exception.
+# Record the version you used in the write-up.
+transformers==4.51.3
+torch>=2.4
+qwen-vl-utils>=0.0.10
+accelerate>=0.34
+# video decoding. Recent torchvision removed io.read_video, which is the
+# backend qwen-vl-utils falls back to, so a real decoder is required.
+decord>=0.6.0
+
+# benchmark download (scripts/fetch_tempcompass.py). huggingface_hub
+# already comes with transformers.
+pyarrow>=14
+
+# optional, for scripts/smoke_gpu.py frame-size reporting
+# opencv-python>=4.9

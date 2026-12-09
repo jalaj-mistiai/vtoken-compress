@@ -1,0 +1,1581 @@
+sample_id,category,answer,choice,correct,n_options,predicted
+tc-multi-choice-1034419625-9a5047,action,A,B,False,3,B. dribbling a basketball
+tc-multi-choice-1034419625-f6d0f3,action,C,B,False,3,B. dribbling a basketball
+tc-multi-choice-1034419625-9fc8db,action,B,C,False,3,C. passing a basketball
+tc-multi-choice-1034419625-40d629,action,C,B,False,3,B. passing a basketball
+tc-multi-choice-1034419625-b746dd,direction,B,B,True,3,B. moving from left to right
+tc-multi-choice-1034419625-53807c,direction,C,A,False,3,A. away from the camera
+tc-multi-choice-1034419625-eb6f84,direction,A,A,True,3,A. from left to right
+tc-multi-choice-1034419625_reverse-02e0a1,direction,B,C,False,4,C. moving away from the camera
+tc-multi-choice-1034419625_reverse-0ea0b7,direction,C,A,False,4,A. away from the camera
+tc-multi-choice-1034419625_reverse-788bea,direction,A,D,False,4,D. away from the camera
+tc-multi-choice-1094590221-ca58b1,action,C,B,False,4,B. passing basketball
+tc-multi-choice-1094590221-fc3ab6,action,A,C,False,4,C. dunking basketball
+tc-multi-choice-1094590221-d03520,action,D,D,True,4,D. shooting basketball
+tc-multi-choice-1094590221-b6ccfa,action,B,B,True,4,B. shooting basketball
+tc-multi-choice-1094590221-5bb776,action,B,B,True,4,B. shooting basketball
+tc-multi-choice-1094590221-7aa434,direction,C,B,False,3,B. left to right
+tc-multi-choice-1094590221-bec10e,direction,B,A,False,3,A. left to right
+tc-multi-choice-1094590221-113d9c,direction,C,B,False,4,B. right bottom
+tc-multi-choice-1094590221_reverse-7aa434,direction,B,B,True,3,B. left to right
+tc-multi-choice-1094590221_reverse-bec10e,direction,A,A,True,3,A. left to right
+tc-multi-choice-1094590221_reverse-d20d53,direction,C,C,True,4,C. left bottom
+tc-multi-choice-1098982673-ee93ca,action,B,B,True,4,B. Dancing and singing
+tc-multi-choice-1098982673-82ccdd,action,B,D,False,4,D. She is walking
+tc-multi-choice-1098982673-646d1a,action,C,A,False,4,A. Cooking
+tc-multi-choice-1098982673-35c898,speed,A,A,True,4,A. normal speed
+tc-multi-choice-1098982673-b0857f,speed,B,B,True,4,B. 1x speed
+tc-multi-choice-1098982673-08c1c9,speed,B,B,True,4,B. real-time speed
+tc-multi-choice-1098982673-212363,speed,C,C,True,4,C. standard pace
+tc-multi-choice-1098982673-7bc4ae,speed,B,B,True,4,B. moderate tempo
+tc-multi-choice-1111657885-2a0219,action,B,B,True,3,B. ice skating
+tc-multi-choice-1111657885-7ff06e,action,C,A,False,3,A. tennis
+tc-multi-choice-1111657885-9363f8,action,C,C,True,3,C. ice skating
+tc-multi-choice-1111657885-81a533,action,A,A,True,3,A. ice skating
+tc-multi-choice-1111657885-5d1863,action,A,A,True,3,A. ice skating
+tc-multi-choice-1111657885-8f695b,speed,B,C,False,3,C. normal speed
+tc-multi-choice-1111657885-338c52,speed,C,C,True,3,C. slow motion
+tc-multi-choice-1111657885-6b0aa3,speed,B,A,False,4,A. real-time speed
+tc-multi-choice-1111657885-469808,direction,A,C,False,3,C. away from the camera
+tc-multi-choice-1111657885-8a1cb0,direction,B,D,False,4,D. away from the camera
+tc-multi-choice-1111657885-3ac116,direction,B,B,True,3,B. gliding towards the camera
+tc-multi-choice-1111657885_reverse-469808,direction,C,C,True,3,C. away from the camera
+tc-multi-choice-1111657885_reverse-8a1cb0,direction,D,D,True,4,D. away from the camera
+tc-multi-choice-1111657885_reverse-3ac116,direction,A,B,False,3,B. gliding towards the camera
+tc-multi-choice-1073873933-1f53df,action,B,A,False,4,A. eating
+tc-multi-choice-1073873933-0115d1,action,D,C,False,4,C. climbing
+tc-multi-choice-1073873933-723d6a,action,D,B,False,4,B. hiding
+tc-multi-choice-1073873933-905b39,action,B,B,True,4,B. fighting
+tc-multi-choice-1073873933-4df8d6,action,D,A,False,4,A. fishing
+tc-multi-choice-1089810425-420aee,action,C,A,False,3,A. cooking
+tc-multi-choice-1089810425-3c13b5,action,B,A,False,3,A. swimming
+tc-multi-choice-1089810425-6dffad,action,B,B,True,3,B. dancing
+tc-multi-choice-1089810425-4a0f71,action,A,A,True,3,A. dancing
+tc-multi-choice-1089810425-26f814,action,A,A,True,3,A. dancing
+tc-multi-choice-1089810425-e0ef6d,speed,B,B,True,3,B. normal speed
+tc-multi-choice-1089810425-43a029,speed,B,B,True,3,B. regular
+tc-multi-choice-1089810425-a044e7,speed,A,A,True,3,A. moderate speed
+tc-multi-choice-1089810425-cf09d8,direction,B,A,False,4,A. left to right
+tc-multi-choice-1089810425-85f6df,direction,A,A,True,4,A. panning from right to left
+tc-multi-choice-1089810425-41fe74,direction,A,A,True,3,A. horizontal
+tc-multi-choice-1089810425-97f926,direction,A,A,True,4,A. leftward
+tc-multi-choice-1089810425_reverse-cf09d8,direction,A,A,True,4,A. left to right
+tc-multi-choice-1089810425_reverse-85f6df,direction,D,A,False,4,A. panning from right to left
+tc-multi-choice-1089810425_reverse-41fe74,direction,A,A,True,3,A. horizontal
+tc-multi-choice-1089810425_reverse-97f926,direction,D,A,False,4,A. leftward
+tc-multi-choice-1077507593-f81214,action,D,B,False,4,B. eating
+tc-multi-choice-1077507593-885f9e,action,C,D,False,4,D. swimming
+tc-multi-choice-1077507593-6baf6f,action,D,A,False,4,A. writing
+tc-multi-choice-1077507593-fb64e5,action,C,A,False,4,A. playing sports
+tc-multi-choice-1077507593-e0cc9b,action,B,C,False,4,C. talking
+tc-multi-choice-1077507593-9cd623,speed,B,A,False,3,A. normal speed
+tc-multi-choice-1077507593-9b53b4,speed,C,B,False,3,B. fast
+tc-multi-choice-1077507593-614c1a,speed,A,C,False,3,C. moderate tempo
+tc-multi-choice-1077507593-af54d9,speed,C,A,False,3,A. medium-paced
+tc-multi-choice-1077507593-1aeac2,order,C,A,False,3,A. Burning in fire
+tc-multi-choice-1077507593-51d7c9,order,A,B,False,3,"B. Burning in fire, and then smoking"
+tc-multi-choice-1077507593-fb9448,order,C,A,False,3,A. After burning in fire
+tc-multi-choice-1077507593-741f34,order,B,A,False,3,"A. Smoking, followed by burning in fire"
+tc-multi-choice-1107116885-fa598d,action,B,A,False,3,A. swimming
+tc-multi-choice-1107116885-f2ae9d,action,B,A,False,3,A. soccer
+tc-multi-choice-1107116885-576326,action,B,B,True,3,B. shooting an arrow
+tc-multi-choice-1107116885-ac1417,action,C,B,False,3,B. playing it like a guitar
+tc-multi-choice-1107116885-294380,action,C,C,True,3,C. shooting an arrow
+tc-multi-choice-1107116885-091ca0,speed,D,D,True,4,D. normal speed
+tc-multi-choice-1107116885-248781,speed,A,B,False,4,B. with time-lapse effect
+tc-multi-choice-1107116885-0fc05c,speed,B,B,True,4,B. normal speed
+tc-multi-choice-1107116885-8bb2f0,speed,D,D,True,4,D. normally
+tc-multi-choice-1107116885-23fcd9,speed,B,B,True,4,B. regular
+tc-multi-choice-1059718130-1047ac,speed,C,B,False,4,B. normal speed
+tc-multi-choice-1059718130-74b094,speed,A,C,False,3,C. real-time
+tc-multi-choice-1059718130-d6a368,speed,C,B,False,4,B. normal speed
+tc-multi-choice-1059718130-752e6b,direction,B,B,True,3,B. rising
+tc-multi-choice-1059718130-7e3651,direction,C,C,True,3,C. rising
+tc-multi-choice-1059718130-03fa81,direction,C,C,True,3,C. rising
+tc-multi-choice-1059718130-9bbab5,attribute_change,C,A,False,3,A. getting darker
+tc-multi-choice-1059718130-1eed07,attribute_change,B,A,False,3,A. remaining stable
+tc-multi-choice-1059718130-e708c7,attribute_change,B,A,False,3,A. remaining constant
+tc-multi-choice-1059718130_reverse-6e8468,direction,A,B,False,3,B. rising
+tc-multi-choice-1059718130_reverse-7e3651,direction,B,C,False,3,C. rising
+tc-multi-choice-1059718130_reverse-03fa81,direction,A,C,False,3,C. rising
+tc-multi-choice-1059718130_reverse-9bbab5,attribute_change,A,A,True,3,A. getting darker
+tc-multi-choice-1059718130_reverse-1eed07,attribute_change,C,A,False,3,A. remaining stable
+tc-multi-choice-1059718130_reverse-e708c7,attribute_change,C,A,False,3,A. remaining constant
+tc-multi-choice-1083845854-640fdb,speed,A,C,False,3,C. normal speed
+tc-multi-choice-1083845854-b3ea05,speed,C,B,False,3,B. normal speed
+tc-multi-choice-1083845854-d021c8,speed,A,B,False,4,B. normal
+tc-multi-choice-1083845854-31ce7f,speed,B,C,False,3,C. normal speed
+tc-multi-choice-1083845854-ee95fd,direction,B,B,True,3,B. clockwise
+tc-multi-choice-1083845854-a9ea77,direction,B,B,True,3,B. moving clockwise
+tc-multi-choice-1083845854-01e2b8,direction,A,A,True,3,A. clockwise
+tc-multi-choice-1083845854_reverse-ee95fd,direction,A,B,False,3,B. clockwise
+tc-multi-choice-1083845854_reverse-a9ea77,direction,C,B,False,3,B. moving clockwise
+tc-multi-choice-1083845854_reverse-01e2b8,direction,C,A,False,3,A. clockwise
+tc-multi-choice-1050618460-ae9155,speed,B,A,False,3,A. normal speed
+tc-multi-choice-1050618460-20bc39,speed,A,A,True,3,A. fast-paced
+tc-multi-choice-1050618460-d88177,speed,A,B,False,3,B. moderately
+tc-multi-choice-1050618460-85cdb7,attribute_change,C,B,False,4,B. shrinking and wilting
+tc-multi-choice-1050618460-a09a8d,attribute_change,D,D,True,4,D. from bud to full bloom
+tc-multi-choice-1050618460-a51c54,attribute_change,A,A,True,4,A. reaching full maturity
+tc-multi-choice-1083113449-353b72,speed,B,C,False,3,C. normal speed
+tc-multi-choice-1083113449-894104,speed,B,B,True,3,B. time-lapse
+tc-multi-choice-1083113449-69786f,speed,A,A,True,3,A. time-lapse
+tc-multi-choice-1083113449-015ba8,speed,B,A,False,3,A. normal speed
+tc-multi-choice-1083113449-c34b3f,attribute_change,C,A,False,3,A. lightening up
+tc-multi-choice-1083113449-98a034,attribute_change,B,B,True,3,B. getting darker
+tc-multi-choice-1083113449-8e06ee,attribute_change,B,B,True,3,B. growing dimmer
+tc-multi-choice-1091143117-31f506,speed,C,C,True,3,C. normal speed
+tc-multi-choice-1091143117-a63755,speed,B,A,False,3,A. fast-forward
+tc-multi-choice-1091143117-e5edaf,speed,B,C,False,3,C. fast-paced
+tc-multi-choice-1091143117-a02fa1,attribute_change,A,B,False,4,B. turning red
+tc-multi-choice-1091143117-57ab49,attribute_change,B,B,True,4,B. from closed to open
+tc-multi-choice-1091143117-ebfc46,attribute_change,C,C,True,4,C. from closed to open
+tc-multi-choice-1100329207-eca0d7,action,A,C,False,3,C. eating grass
+tc-multi-choice-1100329207-f3c518,action,C,A,False,3,A. swimming
+tc-multi-choice-1100329207-70cad8,action,A,A,True,3,A. running
+tc-multi-choice-1100329207-06e68b,action,B,B,True,3,B. running
+tc-multi-choice-1100329207-26298f,action,B,C,False,3,C. playing a musical instrument
+tc-multi-choice-1100329207-232352,direction,D,D,True,4,D. moving forward
+tc-multi-choice-1100329207-898087,direction,D,D,True,4,D. forward
+tc-multi-choice-1100329207-e8ceef,direction,A,A,True,4,A. moving forward
+tc-multi-choice-1100329207-cf5199,speed,B,B,True,4,B. normal speed
+tc-multi-choice-1100329207-b8f010,speed,B,B,True,4,B. normal speed
+tc-multi-choice-1100329207-163731,speed,D,D,True,4,D. regular pace
+tc-multi-choice-1089201973-bfb23d,action,B,B,True,4,B. kicking football
+tc-multi-choice-1089201973-e3e0ae,action,B,B,True,4,B. kicking football
+tc-multi-choice-1089201973-edc353,action,A,B,False,4,B. throwing football
+tc-multi-choice-1089201973-ba78c7,action,B,A,False,4,A. stopping football
+tc-multi-choice-1089201973-bf3d28,action,A,A,True,4,A. kicking football
+tc-multi-choice-1089201973-905b72,speed,C,A,False,3,A. normal speed
+tc-multi-choice-1089201973-6b6f56,speed,B,C,False,3,C. moderate speed
+tc-multi-choice-1089201973-f198a9,speed,A,C,False,3,C. regular speed
+tc-multi-choice-1089201973-a027f3,speed,B,C,False,3,C. standard speed
+tc-multi-choice-1089201973-3b108d,speed,B,B,True,3,B. slow motion
+tc-multi-choice-1089201973-56e875,direction,A,A,True,3,A. moving from left to right
+tc-multi-choice-1089201973-cfcf67,direction,A,A,True,4,A. Rightwards
+tc-multi-choice-1089201973-e5c60b,direction,C,C,True,4,C. from left to right
+tc-multi-choice-1034736653-d0403a,action,C,C,True,4,C. running
+tc-multi-choice-1034736653-cc064c,action,A,A,True,4,A. running
+tc-multi-choice-1034736653-4a82f9,action,B,B,True,4,B. running
+tc-multi-choice-1034736653-7ba62d,action,A,A,True,4,A. running
+tc-multi-choice-1034736653-d10a3b,action,B,B,True,4,B. running
+tc-multi-choice-1034736653-bd9eec,speed,C,A,False,3,A. Normal speed
+tc-multi-choice-1034736653-247f4e,speed,A,A,True,3,A. Faster
+tc-multi-choice-1034736653-703310,speed,A,A,True,3,A. Woman closest to the camera
+tc-multi-choice-1034736653-e6b086,speed,B,B,True,3,B. Fastest
+tc-multi-choice-1034736653-b06a88,direction,C,C,True,3,C. from left to right
+tc-multi-choice-1034736653-257cd7,direction,C,C,True,4,C. left
+tc-multi-choice-1034736653-e11abb,direction,A,A,True,4,A. from left to right
+tc-multi-choice-1098153561-905b72,speed,B,A,False,3,A. normal speed
+tc-multi-choice-1098153561-18c18c,speed,C,B,False,3,B. at a regular pace
+tc-multi-choice-1098153561-e42918,speed,C,B,False,3,B. steady
+tc-multi-choice-1098153561-656c0e,speed,C,B,False,3,B. instantly
+tc-multi-choice-1098153561-398f35,speed,A,C,False,3,C. moderate
+tc-multi-choice-1098153561-dbd7aa,attribute_change,C,C,True,4,C. changing color from green to red
+tc-multi-choice-1098153561-23f810,attribute_change,C,C,True,3,C. green
+tc-multi-choice-1098153561-517c69,attribute_change,B,B,True,3,B. red
+tc-multi-choice-1084153195-a491e8,action,B,B,True,4,B. Swimming
+tc-multi-choice-1084153195-cad6e8,action,B,B,True,4,B. Swimming
+tc-multi-choice-1084153195-356a57,action,A,A,True,4,A. Swimming
+tc-multi-choice-1084153195-4b62d8,direction,A,A,True,3,A. swimming towards the shore
+tc-multi-choice-1084153195-b0f99a,direction,B,B,True,3,B. towards the shore
+tc-multi-choice-1084153195-0acc85,direction,A,A,True,3,A. towards the shore
+tc-multi-choice-1084153195-68a4c4,speed,C,C,True,4,C. normal speed
+tc-multi-choice-1084153195-f7f903,speed,C,D,False,4,D. rapid speed
+tc-multi-choice-1084153195-681eae,speed,A,C,False,4,C. high speed
+tc-multi-choice-1084153195-fd6dc3,speed,A,A,True,4,A. standard speed
+tc-multi-choice-1084153195-b47ff7,speed,C,C,True,4,C. regular speed
+tc-multi-choice-1084153195-19369c,order,A,A,True,3,"A. swimming towards the shore, then getting fed with fish"
+tc-multi-choice-1084153195-bda85c,order,C,A,False,3,A. Getting fed with fish
+tc-multi-choice-1084153195-fba041,order,C,B,False,3,B. Swimming towards the shore
+tc-multi-choice-1054717541-147331,action,B,B,True,3,B. kneading dough
+tc-multi-choice-1054717541-ef8e43,action,A,A,True,3,A. kneading dough
+tc-multi-choice-1054717541-de2ed5,action,B,B,True,3,B. kneading dough
+tc-multi-choice-1054717541-8e6620,action,A,A,True,3,A. kneading dough
+tc-multi-choice-1054717541-3b0d4b,action,B,B,True,3,B. kneading dough
+tc-multi-choice-1054717541-a50939,speed,A,C,False,3,C. at normal speed
+tc-multi-choice-1054717541-8e596f,speed,B,A,False,3,A. medium
+tc-multi-choice-1054717541-5a7fb2,speed,B,A,False,3,A. rapidly
+tc-multi-choice-1054717541-dc1062,speed,A,A,True,3,A. slower
+tc-multi-choice-1081092839-28a8a6,direction,A,B,False,3,B. ascending
+tc-multi-choice-1081092839-c6db52,direction,A,B,False,3,B. rising
+tc-multi-choice-1081092839-e5ccd5,direction,A,C,False,3,C. rotating
+tc-multi-choice-1081092839-1ca69e,direction,A,A,True,3,A. downwards
+tc-multi-choice-1081092839-31f506,speed,A,C,False,3,C. normal speed
+tc-multi-choice-1081092839-5c1b0b,speed,C,A,False,3,A. normal speed
+tc-multi-choice-1081092839-d09706,speed,A,C,False,3,C. regular speed
+tc-multi-choice-1081092839-a85e24,speed,C,A,False,3,A. regular speed
+tc-multi-choice-1059462749-bbb231,action,C,A,False,4,A. reading a book
+tc-multi-choice-1059462749-d795a2,action,D,A,False,4,A. playing soccer
+tc-multi-choice-1059462749-17a892,action,B,B,True,4,B. climbing down a ladder
+tc-multi-choice-1059462749-ee683f,action,A,A,True,4,A. climbing down a ladder
+tc-multi-choice-1059462749-8657e0,direction,B,A,False,4,A. rightwards
+tc-multi-choice-1059462749-88461e,direction,B,C,False,4,C. climbing up
+tc-multi-choice-1059462749-7039e3,direction,D,D,True,4,D. descending
+tc-multi-choice-1059462749-7ec23a,speed,B,B,True,3,B. normal speed
+tc-multi-choice-1059462749-251b0e,speed,C,C,True,3,C. normally
+tc-multi-choice-1059462749-56d6a4,speed,A,A,True,3,A. regular
+tc-multi-choice-1059462749-ba3ce3,speed,A,A,True,3,A. moderate speed
+tc-multi-choice-1059462749-b0b98e,speed,B,B,True,3,B. normal speed
+tc-multi-choice-1077590324-1a7297,action,A,B,False,3,B. cooking
+tc-multi-choice-1077590324-e60d1f,action,B,A,False,3,A. dancing
+tc-multi-choice-1077590324-75c68b,action,B,A,False,3,A. swimming
+tc-multi-choice-1077590324-067ac2,action,B,A,False,3,A. knitting
+tc-multi-choice-1077590324-eeb0f7,action,C,A,False,3,A. reading
+tc-multi-choice-1077590324-15faee,speed,B,B,True,3,B. normal speed
+tc-multi-choice-1077590324-38b469,speed,B,B,True,3,B. normal speed
+tc-multi-choice-1077590324-8dcd6e,speed,B,B,True,3,B. average speed
+tc-multi-choice-1077590324-cf6386,order,B,B,True,4,B. Putting clothes into the washing machine and then standing up to operate the washing machine
+tc-multi-choice-1077590324-e2eaa6,order,B,B,True,4,B. Putting clothes into the washing machine and then turning it on
+tc-multi-choice-1077590324-24dc46,order,C,B,False,4,B. Standing in front of the washing machine and then opening the door
+tc-multi-choice-1040541401-72d28f,action,C,A,False,4,A. painting pictures
+tc-multi-choice-1040541401-5fc6f9,action,B,A,False,4,A. playing chess
+tc-multi-choice-1040541401-c7351b,action,C,A,False,4,A. building sandcastles
+tc-multi-choice-1040541401-a4185a,action,A,C,False,4,C. jumping on the trampoline
+tc-multi-choice-1040541401-b6085d,action,C,B,False,4,B. acting in a play
+tc-multi-choice-1040541401-6b0526,speed,B,B,True,3,B. normal speed
+tc-multi-choice-1040541401-4743ef,speed,A,A,True,3,A. normal speed
+tc-multi-choice-1040541401-93bab1,speed,C,C,True,3,C. medium speed
+tc-multi-choice-1059072773-19bdca,attribute_change,A,A,True,4,A. melting
+tc-multi-choice-1059072773-b99256,attribute_change,C,C,True,4,C. turning into liquid
+tc-multi-choice-1059072773-eb300b,attribute_change,C,C,True,3,C. melting
+tc-multi-choice-1064645467-0273d6,action,C,A,False,4,A. cooking
+tc-multi-choice-1064645467-f1683b,action,B,B,True,4,B. doing exercise
+tc-multi-choice-1064645467-f96eba,action,D,A,False,4,A. knitting
+tc-multi-choice-1064645467-74b609,action,A,A,True,4,A. exercising
+tc-multi-choice-1064645467-353b72,speed,C,C,True,3,C. normal speed
+tc-multi-choice-1064645467-911b2e,speed,A,A,True,3,A. normal speed
+tc-multi-choice-1064645467-c6996e,speed,B,B,True,3,B. normally
+tc-multi-choice-1064645467-64da21,speed,C,C,True,3,C. normal speed
+tc-multi-choice-1064645467-f09f1c,speed,C,C,True,3,C. normal speed
+tc-multi-choice-1064645467-3031d3,order,D,A,False,4,A. jumping up to grab the bar and then putting on his jacket
+tc-multi-choice-1064645467-d3875a,order,B,B,True,3,B. after taking off his jacket
+tc-multi-choice-1064645467-537989,order,C,B,False,3,B. he jumps up to grab the bar and then takes off his jacket with his hands
+tc-multi-choice-1088279109-aa2efa,direction,A,A,True,3,A. rising
+tc-multi-choice-1088279109-4daa16,direction,A,A,True,3,A. up
+tc-multi-choice-1088279109-be9979,direction,B,B,True,3,B. ascending
+tc-multi-choice-1088279109-da1d95,direction,A,A,True,3,A. up
+tc-multi-choice-1088279109-353b72,speed,C,C,True,3,C. normal speed
+tc-multi-choice-1088279109-4f9450,speed,A,A,True,4,A. normal speed
+tc-multi-choice-1088279109-8adb40,speed,A,A,True,4,A. normal speed
+tc-multi-choice-1093573255-9cd623,speed,C,A,False,3,A. normal speed
+tc-multi-choice-1093573255-40abf0,speed,C,A,False,3,A. steadily
+tc-multi-choice-1093573255-74f8b1,speed,B,A,False,3,A. regular speed
+tc-multi-choice-1093573255-b89cbb,attribute_change,B,A,False,4,A. wilting
+tc-multi-choice-1093573255-a5bc1a,attribute_change,C,C,True,4,C. reviving
+tc-multi-choice-1093573255-9be1e5,attribute_change,C,C,True,4,C. reviving
+tc-multi-choice-1105233293-49be38,action,C,A,False,3,A. swimming
+tc-multi-choice-1105233293-add4a0,action,A,A,True,3,A. playing basketball
+tc-multi-choice-1105233293-523bb6,action,A,C,False,3,C. tennis
+tc-multi-choice-1105233293-806e91,action,A,A,True,3,A. playing basketball
+tc-multi-choice-1105233293-dfea44,action,C,C,True,3,C. playing basketball
+tc-multi-choice-1105233293-f72829,speed,B,B,True,4,B. normal speed
+tc-multi-choice-1105233293-d3e1ee,speed,A,A,True,4,A. normal speed
+tc-multi-choice-1105233293-65939e,speed,C,C,True,4,C. normal speed
+tc-multi-choice-1105233293-6629f2,speed,D,D,True,4,D. normal speed
+tc-multi-choice-1105233293-a5b16c,speed,B,B,True,4,B. normal speed
+tc-multi-choice-1105233293-b29513,order,C,C,True,3,C. Passing the ball to each other and then shooting the basketball
+tc-multi-choice-1105233293-0d660f,order,C,C,True,3,C. Passing the ball to each other and then shooting the basketball
+tc-multi-choice-1105233293-e5d6ce,order,C,C,True,3,"C. passing the ball to each other, shooting the basketball"
+tc-multi-choice-1077146132-79e54a,action,A,B,False,3,B. tossing and turning in the bed
+tc-multi-choice-1077146132-9fd8f3,action,A,B,False,3,B. tossing and turning in the bed
+tc-multi-choice-1077146132-35d019,action,B,B,True,3,B. waking up
+tc-multi-choice-1077146132-e20206,action,A,B,False,3,B. tossing and turning in the bed
+tc-multi-choice-1077146132-b3767a,action,B,C,False,3,C. tossing and turning in the bed
+tc-multi-choice-1077146132-830fc1,order,A,A,True,3,A. Getting out of bed
+tc-multi-choice-1077146132-3a9db2,order,A,A,True,3,A. Opening the curtains
+tc-multi-choice-1077146132-86bb5f,order,A,C,False,3,C. Getting out of bed
+tc-multi-choice-1077146132-107a69,attribute_change,C,B,False,3,B. turning darker
+tc-multi-choice-1077146132-79f2ed,attribute_change,C,B,False,3,B. remaining constant
+tc-multi-choice-1077146132-c51f2f,attribute_change,B,A,False,3,A. maintaining steady brightness
+tc-multi-choice-1086688682-db941d,attribute_change,A,A,True,4,A. From red to green
+tc-multi-choice-1086688682-31c229,attribute_change,A,A,True,4,A. Changing color sequence
+tc-multi-choice-1086688682-362250,attribute_change,C,C,True,4,C. Transitioning from red to green
+tc-multi-choice-1096612823-d156f5,action,D,D,True,4,D. driving on the road
+tc-multi-choice-1096612823-4b4694,action,A,A,True,3,A. driving on the road
+tc-multi-choice-1096612823-dc9d3e,action,D,D,True,4,D. driving on the road
+tc-multi-choice-1096612823-bd654e,direction,D,A,False,4,A. zooming out
+tc-multi-choice-1096612823-4f6a33,direction,C,A,False,4,A. panning left
+tc-multi-choice-1096612823-5668e0,direction,D,C,False,4,C. zooming out
+tc-multi-choice-1075484900-3b9e40,direction,C,C,True,4,C. Turning away from the man
+tc-multi-choice-1075484900-67b0fe,direction,C,B,False,4,B. Forward
+tc-multi-choice-1075484900-652e88,direction,C,C,True,4,C. Turning away from the man
+tc-multi-choice-1090578917-25066a,action,A,A,True,4,A. playing soccer
+tc-multi-choice-1090578917-76e0cf,action,A,A,True,4,A. playing soccer
+tc-multi-choice-1090578917-dc7d19,action,C,D,False,4,D. tennis
+tc-multi-choice-1090578917-6b175c,action,D,A,False,4,A. playing chess
+tc-multi-choice-1090578917-9e6fab,action,A,A,True,4,A. playing soccer
+tc-multi-choice-1090578917-025f20,order,C,C,True,3,C. The man is leaping to his right and then standing up
+tc-multi-choice-1090578917-212441,order,B,C,False,3,C. Nothing is happening
+tc-multi-choice-1090578917-c2cb8d,order,B,B,True,3,B. The man is standing up from ground
+tc-multi-choice-1090578917-3d4978,direction,D,C,False,4,C. forward
+tc-multi-choice-1090578917-a3c187,direction,C,B,False,4,B. forwards
+tc-multi-choice-1090578917-23f86e,direction,B,A,False,4,A. counterclockwise
+tc-multi-choice-1075338140-fecab6,direction,C,C,True,4,C. rolling from left to right
+tc-multi-choice-1075338140-1fcf4c,direction,B,B,True,4,B. rolling from left to right
+tc-multi-choice-1075338140-912abe,direction,B,B,True,4,B. rolling from left to right
+tc-multi-choice-1067268403-63776e,direction,B,B,True,3,B. Rotating clockwise
+tc-multi-choice-1067268403-9d21ac,direction,B,B,True,3,B. Clockwise
+tc-multi-choice-1067268403-c7e4f9,direction,C,C,True,3,C. Clockwise
+tc-multi-choice-1067268403-09df34,direction,A,A,True,3,A. Clockwise
+tc-multi-choice-1072594556-f44b04,speed,B,B,True,3,B. faster than other cars
+tc-multi-choice-1072594556-beb4dc,speed,B,D,False,4,D. Information unavailable
+tc-multi-choice-1072594556-745ea1,speed,A,C,False,4,C. There is no motion
+tc-multi-choice-1096007487-ce07b3,direction,C,A,False,4,A. upward
+tc-multi-choice-1096007487-faed28,direction,B,D,False,4,D. expanding
+tc-multi-choice-1096007487-e24a12,direction,A,B,False,4,B. rotating clockwise
+tc-multi-choice-1095939659-ba97ce,direction,B,B,True,4,B. Clockwise
+tc-multi-choice-1095939659-476014,direction,A,A,True,4,A. Clockwise
+tc-multi-choice-1095939659-881ed7,direction,B,B,True,4,B. Rotating clockwise
+tc-multi-choice-1059632327-36cf6f,direction,A,B,False,4,B. spinning clockwise and anticlockwise
+tc-multi-choice-1059632327-10d303,direction,D,A,False,4,A. moving in a circular path
+tc-multi-choice-1059632327-649aec,direction,A,B,False,4,B. shooting straight ahead
+tc-multi-choice-1098785169-0b779e,direction,C,A,False,4,A. counterclockwise
+tc-multi-choice-1098785169-265835,direction,C,B,False,4,B. counter clockwise
+tc-multi-choice-1098785169-af1c76,direction,C,B,False,4,B. counter clockwise
+tc-multi-choice-1099984801-13cf10,direction,C,C,True,3,C. moving towards the camera
+tc-multi-choice-1099984801-efa9f3,direction,A,D,False,4,D. away from the camera
+tc-multi-choice-1099984801-6a77c3,direction,D,B,False,4,B. in a circular motion
+tc-multi-choice-1099984801-9cd623,speed,C,A,False,3,A. normal speed
+tc-multi-choice-1099984801-2c4b41,speed,A,C,False,3,C. real-time
+tc-multi-choice-1099984801-e9fe14,speed,A,C,False,3,C. normal speed
+tc-multi-choice-1099984801-066c94,attribute_change,B,A,False,3,A. staying the same
+tc-multi-choice-1099984801-c2dea9,attribute_change,A,A,True,3,A. getting darker
+tc-multi-choice-1099984801-8f96d1,attribute_change,A,A,True,3,A. getting darker
+tc-multi-choice-1082419672-e8ad2b,direction,C,B,False,3,B. flying forwards
+tc-multi-choice-1082419672-62aca6,direction,A,A,True,3,A. straight line
+tc-multi-choice-1082419672-91e812,direction,D,A,False,4,A. forward
+tc-multi-choice-1058985719-16755f,direction,A,D,False,4,D. left to right
+tc-multi-choice-1058985719-7e9bba,direction,B,A,False,4,A. anticlockwise
+tc-multi-choice-1058985719-415557,direction,A,A,True,4,A. vertically upwards
+tc-multi-choice-1055413730-39bb09,direction,A,C,False,4,C. Leftwards
+tc-multi-choice-1055413730-532705,direction,C,A,False,3,A. spinning to the left
+tc-multi-choice-1055413730-08d885,direction,C,B,False,4,B. towards the camera
+tc-multi-choice-1081684532-d8abb5,direction,C,C,True,4,C. flying towards the camera
+tc-multi-choice-1081684532-160f91,direction,B,D,False,4,D. away from the camera
+tc-multi-choice-1081684532-0bc81d,direction,A,C,False,3,C. away from the camera
+tc-multi-choice-23391142-3ee4b9,action,B,B,True,3,B. playing badminton
+tc-multi-choice-23391142-4dfb09,action,B,A,False,3,A. swimming
+tc-multi-choice-23391142-275484,action,A,A,True,3,A. playing badminton
+tc-multi-choice-23391142-f7a49c,action,B,A,False,3,A. knitting
+tc-multi-choice-23391142-1e8a43,action,C,C,True,3,C. playing badminton
+tc-multi-choice-23391142-8f941d,direction,D,D,True,4,D. To the right
+tc-multi-choice-23391142-b90184,direction,D,C,False,4,C. Zoom out
+tc-multi-choice-23391142-59cd48,direction,B,C,False,4,C. Away from the camera
+tc-multi-choice-23391142-9cd623,speed,B,A,False,3,A. normal speed
+tc-multi-choice-23391142-02d1b2,speed,C,B,False,3,B. at a moderate pace
+tc-multi-choice-23391142-f854b2,speed,C,A,False,3,A. regular speed
+tc-multi-choice-23391142-44c4a6,speed,B,A,False,3,A. fast
+tc-multi-choice-23391142-02deb0,speed,A,C,False,3,C. normal
+tc-multi-choice-1078368947-c008c3,action,C,C,True,3,C. reading a book while taking a bath
+tc-multi-choice-1078368947-830a4a,action,A,B,False,3,B. listening to music while taking a bath
+tc-multi-choice-1078368947-7edb03,action,B,A,False,3,A. washing her hair while taking a bath
+tc-multi-choice-1099738787-94fda8,attribute_change,B,B,True,3,B. falling apart
+tc-multi-choice-1099738787-fd4a27,attribute_change,D,A,False,4,A. rebuilding
+tc-multi-choice-1099738787-424993,attribute_change,C,D,False,4,D. intact
+tc-multi-choice-1094219575-b3a0c4,speed,B,A,False,4,A. normal speed
+tc-multi-choice-1094219575-7f76a1,speed,A,D,False,4,D. paused
+tc-multi-choice-1094219575-224365,speed,A,D,False,4,D. at a regular pace
+tc-multi-choice-1094219575-f6d381,speed,C,C,True,4,C. time-lapse speed
+tc-multi-choice-1094219575-b767d6,speed,C,B,False,4,B. in real-time
+tc-multi-choice-1094219575-3d5f14,attribute_change,D,D,True,4,D. wilting
+tc-multi-choice-1094219575-8612c9,attribute_change,A,D,False,4,D. blooming
+tc-multi-choice-1094219575-093f93,attribute_change,C,C,True,4,C. changing from full blossom to withered
+tc-multi-choice-1053758117-18f737,direction,C,A,False,3,A. Zoom out from a 3D digital brain
+tc-multi-choice-1053758117-19bb9f,direction,A,D,False,4,D. zooming out
+tc-multi-choice-1053758117-ae5dbb,direction,D,C,False,4,C. zooming out
+tc-multi-choice-1069717165-935d41,order,B,C,False,3,"C. nodding her head, followed by shaking her head"
+tc-multi-choice-1069717165-1c92da,order,C,B,False,4,B. nothing
+tc-multi-choice-1069717165-55c227,order,A,C,False,4,C. nodding her head and then shaking her head
+tc-multi-choice-1041584314-6e41a7,order,C,B,False,3,"B. Smiling, then showing a serious expression"
+tc-multi-choice-1041584314-d4dc48,order,A,B,False,3,B. Before showing a serious expression
+tc-multi-choice-1041584314-4b7974,order,A,A,True,3,A. from serious to smiling
+tc-multi-choice-1067427023-905b72,speed,B,A,False,3,A. normal speed
+tc-multi-choice-1067427023-d70254,speed,A,B,False,3,B. normal speed
+tc-multi-choice-1067427023-bf5eaf,speed,C,A,False,3,A. real-time
+tc-multi-choice-1067427023-5ba034,attribute_change,B,B,True,3,B. melting
+tc-multi-choice-1067427023-68749c,attribute_change,C,B,False,3,B. growing in size
+tc-multi-choice-1067427023-b9e285,attribute_change,B,B,True,3,B. melting
+tc-multi-choice-1093948229-03e4ac,attribute_change,D,A,False,4,A. melting
+tc-multi-choice-1093948229-0260de,attribute_change,B,C,False,4,C. melting
+tc-multi-choice-1093948229-ff060f,attribute_change,C,B,False,4,B. melting
+tc-multi-choice-1106668103-7b0361,direction,B,B,True,3,B. moving forward
+tc-multi-choice-1106668103-fb3241,direction,B,B,True,4,B. moving forward
+tc-multi-choice-1106668103-0cf1e6,direction,C,C,True,3,C. moving forward
+tc-multi-choice-1049965795-ed7e6a,attribute_change,C,A,False,4,A. turning off
+tc-multi-choice-1049965795-94d2f7,attribute_change,C,C,True,4,C. light up
+tc-multi-choice-1049965795-a7e86b,attribute_change,D,D,True,4,D. light up
+tc-multi-choice-1052364490-c9c548,attribute_change,B,B,True,3,B. increasing
+tc-multi-choice-1052364490-bd559e,attribute_change,B,B,True,3,B. growing
+tc-multi-choice-1052364490-c012f2,attribute_change,B,B,True,3,B. growing
+tc-multi-choice-1080990179-2a2437,attribute_change,B,B,True,3,B. shrinking and drying out
+tc-multi-choice-1080990179-75b336,attribute_change,A,B,False,3,B. remaining in the same shape
+tc-multi-choice-1080990179-3ab7dc,attribute_change,B,A,False,3,A. swelling and becoming juicy
+tc-multi-choice-1057163434-5f0f49,direction,B,B,True,4,B. putting it on top of the burger
+tc-multi-choice-1057163434-a94184,direction,C,C,True,4,C. putting it on top of the burger
+tc-multi-choice-1057163434-8f15c5,direction,A,C,False,3,C. inserting it inside the burger
+tc-multi-choice-1085910917-7d1b99,action,A,A,True,3,A. drinking
+tc-multi-choice-1085910917-cfa21a,action,B,A,False,3,A. running
+tc-multi-choice-1085910917-ff2b5c,action,C,A,False,3,A. reading
+tc-multi-choice-1085910917-c74f91,action,A,A,True,3,A. drinking
+tc-multi-choice-1085910917-a48ab2,action,B,B,True,3,B. drinking
+tc-multi-choice-1085910917-c70081,order,A,B,False,3,B. turning back and then drinking a glass of water
+tc-multi-choice-1085910917-a2cace,order,C,C,True,3,C. drinking a glass of water
+tc-multi-choice-1085910917-752a61,order,C,C,True,3,C. turning back
+tc-multi-choice-1058907236-763919,action,C,C,True,4,C. Foraging
+tc-multi-choice-1058907236-53e89d,action,D,D,True,4,D. Foraging for nuts
+tc-multi-choice-1058907236-fb932d,action,B,B,True,4,B. Foraging for nuts
+tc-multi-choice-1058907236-2caf92,order,C,A,False,3,A. Cannot be determined from the given information
+tc-multi-choice-1058907236-83714b,order,A,C,False,3,C. Cannot be determined from the given information
+tc-multi-choice-1058907236-67f9b2,order,A,B,False,3,B. Cannot be determined from the given information
+tc-multi-choice-1058907236-7b041c,order,C,B,False,3,B. Cannot be determined from the given information
+tc-multi-choice-1077575504-63edaf,attribute_change,B,B,True,4,B. growing
+tc-multi-choice-1077575504-49a578,attribute_change,B,D,False,4,D. dissolving
+tc-multi-choice-1077575504-4ced2f,attribute_change,C,D,False,4,D. becoming smaller
+tc-multi-choice-23370985-0c263d,attribute_change,A,B,False,3,B. melting
+tc-multi-choice-23370985-964376,attribute_change,C,C,True,4,C. growing in size
+tc-multi-choice-23370985-217c01,attribute_change,D,C,False,4,C. melting
+tc-multi-choice-1100319395-22b0fb,direction,A,A,True,4,A. clockwise
+tc-multi-choice-1100319395-5643c2,direction,A,A,True,3,A. spinning clockwise
+tc-multi-choice-1100319395-8958dc,direction,C,C,True,4,C. clockwise
+tc-multi-choice-1067268406-fa1c58,speed,B,B,True,3,B. faster than the camera
+tc-multi-choice-1067268406-a7441c,speed,A,A,True,3,A. It is faster.
+tc-multi-choice-1067268406-293640,speed,A,C,False,3,"C. No, they move at the same speed."
+tc-multi-choice-1092682551-b93857,speed,C,B,False,3,B. faster than the camera
+tc-multi-choice-1092682551-fd39c0,speed,B,B,True,3,B. They are slower.
+tc-multi-choice-1092682551-81f5e0,speed,C,B,False,3,"B. No, they move at the same speed."
+tc-multi-choice-1101200293-a1c8c6,direction,D,A,False,4,A. counterclockwise
+tc-multi-choice-1101200293-b24bd9,direction,A,A,True,4,A. clockwise
+tc-multi-choice-1101200293-6d5e1c,direction,A,A,True,4,A. clockwise
+tc-multi-choice-1072453637-85e0d6,direction,A,B,False,4,B. panning downwards around a fighter jet
+tc-multi-choice-1072453637-0973b1,direction,C,C,True,4,C. Moving to the rear of a fighter jet
+tc-multi-choice-1072453637-894659,direction,A,B,False,4,B. Panning upward around a fighter jet
+tc-multi-choice-1072453637-a772e1,order,C,A,False,4,"A. shooting three missiles, then shooting four missiles"
+tc-multi-choice-1072453637-2d619e,order,B,A,False,4,A. shooting two missiles
+tc-multi-choice-1072453637-c7bcb8,order,B,A,False,4,A. shooting three missiles
+tc-multi-choice-3396473605-92523a,direction,C,C,True,4,C. from left to right
+tc-multi-choice-3396473605-2d5cc1,direction,C,A,False,4,A. the star in the center
+tc-multi-choice-3396473605-493a93,direction,B,C,False,4,C. upwards
+tc-multi-choice-1086820415-94f63c,direction,C,B,False,4,B. moving horizontally towards the right side of the screen
+tc-multi-choice-1086820415-3c6463,direction,C,B,False,4,B. diagonally towards the bottom-right corner
+tc-multi-choice-1086820415-c4f20f,direction,A,D,False,4,D. expanding from the center
+tc-multi-choice-1081513610-66070a,action,B,B,True,4,B. discussing
+tc-multi-choice-1081513610-8c500f,action,A,B,False,4,B. reading
+tc-multi-choice-1081513610-415260,action,C,B,False,4,B. playing basketball
+tc-multi-choice-1081513610-523a03,action,A,A,True,4,A. discussing
+tc-multi-choice-1081513610-72c4f5,action,D,C,False,4,C. fishing
+tc-multi-choice-1073831006-8742b1,action,C,C,True,3,C. running
+tc-multi-choice-1073831006-60344c,action,A,A,True,3,A. running
+tc-multi-choice-1073831006-76df6e,action,A,A,True,3,A. running
+tc-multi-choice-1073831006-8213a1,direction,B,B,True,3,B. from left to right
+tc-multi-choice-1073831006-5846d4,direction,A,A,True,4,A. from left to right relative to the camera
+tc-multi-choice-1073831006-6cc35d,direction,C,C,True,4,C. rightward
+tc-multi-choice-1073831006-6f8df2,speed,A,D,False,4,D. normal speed
+tc-multi-choice-1073831006-1f9154,speed,C,A,False,3,A. normal speed
+tc-multi-choice-1073831006-439681,speed,C,B,False,3,B. normal speed
+tc-multi-choice-1069338034-f2e348,action,A,A,True,3,A. eating and drinking
+tc-multi-choice-1069338034-fd5032,action,C,B,False,3,B. swimming and drinking
+tc-multi-choice-1069338034-0c05a1,action,B,A,False,3,A. swimming and cleaning themselves
+tc-multi-choice-1076880707-b69f14,action,C,C,True,3,C. scratching against a tree
+tc-multi-choice-1076880707-e742e5,action,C,C,True,3,C. scratching against a tree
+tc-multi-choice-1076880707-572bd1,action,A,A,True,3,A. scratching against a tree
+tc-multi-choice-1092278063-6c377c,direction,A,A,True,3,A. moving in opposite directions on a conveyor belt
+tc-multi-choice-1092278063-9ad010,direction,B,B,True,3,B. straight motion
+tc-multi-choice-1092278063-560f1a,direction,B,B,True,3,B. in opposite directions
+tc-multi-choice-1092278063-08c8e8,speed,A,A,True,4,A. normal speed
+tc-multi-choice-1092278063-c2c71c,speed,C,C,True,4,C. at a moderate pace
+tc-multi-choice-1092278063-a8f46a,speed,D,A,False,4,A. zero velocity
+tc-multi-choice-1024867412-78d37f,action,B,A,False,4,A. eating
+tc-multi-choice-1024867412-a56d91,action,D,B,False,4,B. swimming
+tc-multi-choice-1024867412-4146d8,action,C,B,False,4,B. dancing
+tc-multi-choice-1024867412-0b2ea2,action,A,C,False,4,C. running
+tc-multi-choice-1024867412-50f8f1,action,B,A,False,4,A. building a sandcastle
+tc-multi-choice-1024867412-dd8716,direction,C,C,True,4,C. Taking a right turn
+tc-multi-choice-1024867412-096182,direction,B,D,False,4,D. Forward
+tc-multi-choice-1024867412-e5e7a5,direction,D,A,False,4,A. Making a left turn
+tc-multi-choice-1076877854-9a53df,action,A,C,False,4,C. harvesting crops
+tc-multi-choice-1076877854-d32fe7,action,C,C,True,4,C. caring for seedlings
+tc-multi-choice-1076877854-db0e03,action,B,B,True,4,B. caring for seedlings
+tc-multi-choice-1076877854-aebb13,direction,A,B,False,4,B. Towards the camera
+tc-multi-choice-1076877854-c7958e,direction,D,A,False,4,A. Rotating
+tc-multi-choice-1076877854-0d352b,direction,C,B,False,4,B. Ascending and descending
+tc-multi-choice-1104673225-6b7054,action,C,D,False,4,D. making salad
+tc-multi-choice-1104673225-b19d0a,action,B,C,False,4,C. making salad
+tc-multi-choice-1104673225-3ede8d,action,D,B,False,4,B. making salad
+tc-multi-choice-1100468035-3a1859,direction,B,B,True,4,B. zooming forward
+tc-multi-choice-1100468035-894b27,direction,D,D,True,4,D. zooming forward
+tc-multi-choice-1100468035-c676fd,direction,C,C,True,4,C. zooming forward
+tc-multi-choice-1100468035-d10037,attribute_change,C,C,True,3,C. gradually opening
+tc-multi-choice-1100468035-e0d478,attribute_change,A,A,True,4,A. by gradually opening
+tc-multi-choice-1100468035-315051,attribute_change,A,A,True,4,A. opening
+tc-multi-choice-315784-4f0b34,speed,C,C,True,3,C. moving faster
+tc-multi-choice-315784-aecedb,speed,C,B,False,3,B. equal
+tc-multi-choice-315784-61ac21,speed,C,A,False,3,A. moving at the same speed
+tc-multi-choice-3411806181-55f98e,action,A,A,True,3,A. recharging an electric vehicle
+tc-multi-choice-3411806181-b749e0,action,C,C,True,3,C. recharging an EV
+tc-multi-choice-3411806181-6d5dbf,action,C,C,True,4,C. recharging an electric vehicle
+tc-multi-choice-3411806181-3724ee,direction,C,C,True,3,C. Towards the car
+tc-multi-choice-3411806181-016de4,direction,C,C,True,3,C. plugging it into the car
+tc-multi-choice-3411806181-a4d453,direction,B,B,True,3,B. the car
+tc-multi-choice-3411806181-31f506,speed,B,C,False,3,C. normal speed
+tc-multi-choice-3411806181-28cceb,speed,C,A,False,3,A. real-time speed
+tc-multi-choice-3411806181-3f5d7a,speed,A,C,False,3,C. normal speed
+tc-multi-choice-1043054206-d6ff8e,speed,B,B,True,4,B. Driving faster than other cars
+tc-multi-choice-1043054206-4a3b0a,speed,B,B,True,4,B. Traveling at a faster pace than other cars
+tc-multi-choice-1043054206-93d24a,speed,B,B,True,4,B. Moving faster than other cars
+tc-multi-choice-1096238125-d0a4e0,action,C,B,False,4,B. jumping rope
+tc-multi-choice-1096238125-de92e2,action,B,B,True,4,B. lifting kettlebell
+tc-multi-choice-1096238125-739e11,action,C,A,False,4,A. playing tennis
+tc-multi-choice-1096238125-36fba8,speed,A,C,False,3,C. Faster
+tc-multi-choice-1096238125-3db8c8,speed,C,C,True,3,C. Approximately the same
+tc-multi-choice-1096238125-b048aa,speed,A,A,True,3,A. same speed
+tc-multi-choice-1103088481-faad08,action,D,D,True,4,D. buying vegetables
+tc-multi-choice-1103088481-21d819,action,D,D,True,4,D. buying vegetables
+tc-multi-choice-1103088481-80c147,action,A,C,False,4,C. packaging vegetables
+tc-multi-choice-1103088481-ccc164,order,A,B,False,4,B. Placing a black vegetables into the trolley and then placing a green vegetables into the trolley
+tc-multi-choice-1103088481-23efb9,order,C,B,False,4,"B. First, a black vegetables and then a green vegetables"
+tc-multi-choice-1103088481-d7f0c3,order,D,B,False,4,B. Removing a green vegetables from the trolley
+tc-multi-choice-1055981522-05f84f,attribute_change,C,C,True,4,C. turning into spheres
+tc-multi-choice-1055981522-291cfa,attribute_change,A,C,False,4,C. remaining as cubes
+tc-multi-choice-1055981522-0e9632,attribute_change,C,C,True,4,C. spheres
+tc-multi-choice-1061017846-d05998,speed,C,C,True,3,C. travels at the same speed as the boat on the bottom of the screen
+tc-multi-choice-1061017846-8cc0d7,speed,A,A,True,3,"A. no, it's moving at the same speed"
+tc-multi-choice-1061017846-17ab9d,speed,A,B,False,3,B. significantly faster
+tc-multi-choice-1097341567-a9c064,order,B,C,False,3,C. They both appear at the same time
+tc-multi-choice-1097341567-2049fd,order,A,C,False,3,C. The bars and the arrow appear at the same time
+tc-multi-choice-1097341567-b0a15e,order,B,B,True,3,B. The arrow appears
+tc-multi-choice-1056433484-7d57fc,direction,A,A,True,3,A. Counter-clockwise
+tc-multi-choice-1056433484-5c957d,direction,B,B,True,3,B. Counter-clockwise
+tc-multi-choice-1056433484-29e88a,direction,A,A,True,3,A. Counter-clockwise
+tc-multi-choice-1056433484-84a5f5,speed,A,B,False,3,B. Slower than the sun
+tc-multi-choice-1056433484-821580,speed,B,B,True,3,B. The earth rotates faster than the sun
+tc-multi-choice-1056433484-fc80b2,speed,C,B,False,3,B. The sun rotates faster than the earth
+tc-multi-choice-1073914229-7f899c,direction,B,A,False,3,A. in the same direction
+tc-multi-choice-1073914229-f10140,direction,C,B,False,4,B. in the same direction
+tc-multi-choice-1073914229-ca3909,direction,D,D,True,4,D. moving towards each other
+tc-multi-choice-1099360359-a2637b,speed,D,B,False,4,B. There is no information about their speeds
+tc-multi-choice-1099360359-9115a0,speed,D,A,False,4,A. There is no information about their speeds
+tc-multi-choice-1099360359-6e67f1,speed,A,D,False,4,D. The train closer to the screen
+tc-multi-choice-1098970151-d91202,action,A,A,True,4,A. licking its paw
+tc-multi-choice-1098970151-155fc1,action,C,C,True,4,C. paws
+tc-multi-choice-1098970151-2fb5b0,action,A,A,True,4,A. licking its paw
+tc-multi-choice-1081734740-9937d5,attribute_change,A,A,True,4,A. It is turning from green to yellow
+tc-multi-choice-1081734740-f46e6c,attribute_change,C,C,True,3,C. Yellow
+tc-multi-choice-1081734740-63697a,attribute_change,C,C,True,4,C. It is becoming yellow
+tc-multi-choice-1093719871-c73fb3,attribute_change,C,D,False,4,D. turning from full blossom to withered
+tc-multi-choice-1093719871-dd2c28,attribute_change,D,A,False,4,A. from small buds to big flowers
+tc-multi-choice-1093719871-25a15c,attribute_change,D,D,True,4,D. fully bloomed
+tc-multi-choice-1042819039-353b72,speed,B,C,False,3,C. normal speed
+tc-multi-choice-1042819039-056e30,speed,C,A,False,3,A. normal speed
+tc-multi-choice-1042819039-8c190e,speed,B,A,False,3,A. in real-time
+tc-multi-choice-1042819039-d8d4cf,order,A,C,False,4,"C. The street was filled with vehicles, then it was filled with people"
+tc-multi-choice-1042819039-921d07,order,B,A,False,3,A. The street was filled with vehicles
+tc-multi-choice-1042819039-718c7c,order,A,C,False,3,C. The street was filled with people
+tc-multi-choice-1093139559-3d3312,direction,A,A,True,4,A. Zooming into three football players
+tc-multi-choice-1093139559-66ea09,direction,A,C,False,4,C. Zooming out
+tc-multi-choice-1093139559-7e2f19,direction,B,D,False,4,D. Standing still
+tc-multi-choice-1093139559-e97c21,attribute_change,C,A,False,3,A. staying the same
+tc-multi-choice-1093139559-f63f74,attribute_change,C,C,True,3,C. intensifying
+tc-multi-choice-1093139559-7e5c95,attribute_change,B,B,True,3,B. becoming more visible
+tc-multi-choice-1055973887-a49a6d,attribute_change,C,B,False,3,B. getting smaller
+tc-multi-choice-1055973887-0ab2ac,attribute_change,B,B,True,3,B. expanding out
+tc-multi-choice-1055973887-9f9408,attribute_change,C,C,True,3,C. growing in size
+tc-multi-choice-1098710341-a805be,action,B,B,True,4,B. pouring water into a glass
+tc-multi-choice-1098710341-9ba9dc,action,C,C,True,4,C. pouring water into a glass
+tc-multi-choice-1098710341-b56949,action,D,D,True,4,D. pouring water into a glass
+tc-multi-choice-1098710341-d1f687,attribute_change,C,B,False,4,B. It is going from full of water to empty
+tc-multi-choice-1098710341-32ba9f,attribute_change,B,A,False,4,A. It is broken into pieces
+tc-multi-choice-1098710341-4d1361,attribute_change,C,A,False,4,A. Water was disappearing from the glass
+tc-multi-choice-1062736174-dcb546,action,C,B,False,4,B. sprinkling vegetables on steak
+tc-multi-choice-1062736174-85e5f3,action,C,A,False,4,A. flipping the steak
+tc-multi-choice-1062736174-cb1203,action,B,A,False,4,A. marinating with spices
+tc-multi-choice-1099116143-6d29b6,attribute_change,B,B,True,4,B. White foam appears on the surface
+tc-multi-choice-1099116143-6930a6,attribute_change,A,A,True,3,A. White foam appears on the surface
+tc-multi-choice-1099116143-31f250,attribute_change,A,A,True,4,A. White foam appears on the surface
+tc-multi-choice-1108398787-2c0221,action,B,A,False,4,A. Chatting on a smartphone device
+tc-multi-choice-1108398787-93df4c,action,C,A,False,4,A. Watching videos on a smartphone device
+tc-multi-choice-1108398787-332f04,action,D,A,False,4,A. Listening to music
+tc-multi-choice-1108398787-a8694c,order,A,A,True,4,A. Scrolling down and then entering passwords
+tc-multi-choice-1108398787-16dc32,order,C,A,False,4,A. Entering passwords and then scrolling down
+tc-multi-choice-1108398787-66cb42,order,A,A,True,4,A. Scrolling down and then entering passwords
+tc-multi-choice-1080591311-03c926,direction,B,A,False,4,A. moving towards the right
+tc-multi-choice-1080591311-0b262d,direction,D,D,True,4,D. floating upwards
+tc-multi-choice-1080591311-3db8b5,direction,D,C,False,4,C. going towards the screen
+tc-multi-choice-1107034223-e52017,action,D,A,False,4,A. swimming
+tc-multi-choice-1107034223-511422,action,C,B,False,4,B. eating
+tc-multi-choice-1107034223-6bfe90,action,C,B,False,4,B. drinking water
+tc-multi-choice-1107034223-3b2487,order,D,D,True,4,D. Catching a fish and then turning back
+tc-multi-choice-1107034223-8bd5a9,order,C,A,False,4,A. Catching a fish and then climbing up a tree
+tc-multi-choice-1107034223-5186cd,order,A,B,False,4,B. Jumping out of water
+tc-multi-choice-1025623079-ebad95,attribute_change,D,C,False,4,C. in construction
+tc-multi-choice-1025623079-c2d279,attribute_change,B,A,False,4,A. in construction
+tc-multi-choice-1025623079-25c59c,attribute_change,B,B,True,4,B. collapsing
+tc-multi-choice-1094782389-250fc3,action,D,B,False,4,B. Jumping towards a woman
+tc-multi-choice-1094782389-48b2c1,action,B,C,False,4,C. Wagging its tail at a woman
+tc-multi-choice-1094782389-b92bdd,action,D,B,False,4,B. Fetching a ball thrown by the woman
+tc-multi-choice-3411228673-f7882a,direction,B,B,True,3,B. upwards among skyscraper buildings
+tc-multi-choice-3411228673-670706,direction,D,B,False,4,B. forwards
+tc-multi-choice-3411228673-bd43c8,direction,D,B,False,4,B. flying forwards
+tc-multi-choice-1043487715-80ea13,action,A,A,True,3,A. diving into water
+tc-multi-choice-1043487715-945937,action,C,C,True,3,C. diving into water
+tc-multi-choice-1043487715-5d9219,action,B,B,True,3,B. diving into water
+tc-multi-choice-1043487715-ee73d7,order,A,A,True,2,A. diving into water and then making gestures to the camera
+tc-multi-choice-1043487715-22f644,order,B,B,True,3,B. diving into water
+tc-multi-choice-1043487715-973041,order,C,A,False,3,A. diving into water
+tc-multi-choice-1093737353-655545,direction,A,A,True,4,A. panning to the right
+tc-multi-choice-1093737353-2aa416,direction,B,B,True,4,B. rightwards
+tc-multi-choice-1093737353-6faf49,direction,B,A,False,4,A. panning to the left
+tc-multi-choice-1093737353-0f9cef,order,D,B,False,4,B. A beaker and then a line of test tubes
+tc-multi-choice-1093737353-ddef9d,order,C,C,True,3,C. A line of test tubes
+tc-multi-choice-1093737353-3ac7e6,order,A,C,False,3,C. A line of test tubes
+tc-multi-choice-1063373449-3a83c6,attribute_change,D,B,False,4,B. mutating into a new strain
+tc-multi-choice-1063373449-5a59b9,attribute_change,B,C,False,4,C. avoiding them by hiding in cells
+tc-multi-choice-1063373449-38e606,attribute_change,C,D,False,4,D. it replicates
+tc-multi-choice-1017768724-0fec60,direction,D,A,False,4,A. moving upwards
+tc-multi-choice-1017768724-8a770e,direction,D,C,False,4,C. forward
+tc-multi-choice-1017768724-e6f707,direction,A,A,True,4,A. moving rightwards
+tc-multi-choice-1106280325-05c5c5,action,C,C,True,4,C. reading book
+tc-multi-choice-1106280325-98bf74,action,D,A,False,4,A. painting a picture
+tc-multi-choice-1106280325-45b7be,action,A,A,True,4,A. woman reading book on the grass
+tc-multi-choice-1106280325-1e9825,order,B,B,True,3,"B. A girl is shown reading a book, then a body of water is shown"
+tc-multi-choice-1106280325-e4b5ad,order,C,B,False,3,B. A body of water is shown
+tc-multi-choice-1106280325-27a59a,order,C,C,True,3,C. A body of water is shown
+tc-multi-choice-1100117263-e7a3ad,direction,A,A,True,4,A. downward
+tc-multi-choice-1100117263-fdd30f,direction,C,B,False,4,B. sitting on the back of an adult lion
+tc-multi-choice-1100117263-77c405,direction,A,C,False,4,C. walking forward
+tc-multi-choice-15695290-1e9df7,action,C,B,False,3,B. reading a book
+tc-multi-choice-15695290-825af3,action,A,A,True,3,A. drawing a picture
+tc-multi-choice-15695290-534dd3,action,C,A,False,3,A. typing on the computer
+tc-multi-choice-15695290-6c6632,order,A,A,True,3,"A. A house is drawn, then a family of people is drawn"
+tc-multi-choice-15695290-69d1ff,order,C,C,True,3,C. The house being drawn occurs before the family of people being drawn
+tc-multi-choice-15695290-a5a904,order,A,B,False,3,"B. The family of people is drawn first, then the house is drawn"
+tc-multi-choice-1091090295-cdae74,order,A,C,False,3,"C. A hippo pokes its head out of water, then a bird flying onto the back of a hippo"
+tc-multi-choice-1091090295-6e4899,order,A,C,False,4,C. A hippo pokes its head out of water
+tc-multi-choice-1091090295-876de8,order,D,C,False,4,C. A bird flying onto the back of a hippo
+tc-multi-choice-1021488277-c6b1d0,direction,D,D,True,4,D. A person picks up the pineapple
+tc-multi-choice-1021488277-c13ee8,direction,D,B,False,4,B. The pineapple is being rotated by a person.
+tc-multi-choice-1021488277-b57668,direction,C,D,False,4,D. The pineapple is released and falls downward.
+tc-multi-choice-1106899445-2be282,action,C,C,True,3,C. squeezing out toothpaste on the toothbrush
+tc-multi-choice-1106899445-d6b282,action,C,C,True,3,C. squeezing out toothpaste on a toothbrush
+tc-multi-choice-1106899445-8c0e14,action,C,C,True,3,C. toothpaste being squeezed on a toothbrush
+tc-multi-choice-1067925569-9a072e,order,A,A,True,3,"A. First, a container ship is shown, then a cargo train is shown"
+tc-multi-choice-1067925569-115662,order,A,A,True,3,"A. Firstly, a container ship is shown, secondly a cargo train is shown"
+tc-multi-choice-1067925569-3e630c,order,C,D,False,4,D. A container truck is shown before a cargo train is shown
+tc-multi-choice-1062609286-b6b54f,attribute_change,C,A,False,3,A. decreasing
+tc-multi-choice-1062609286-544b83,attribute_change,A,C,False,3,C. decreasing
+tc-multi-choice-1062609286-2e4347,attribute_change,B,A,False,3,A. decreasing
+tc-multi-choice-1100397435-31b2b3,action,B,B,True,3,B. starts the robot vacuum cleaner
+tc-multi-choice-1100397435-b8b92d,action,B,B,True,3,B. starts the robot vacuum cleaner
+tc-multi-choice-1100397435-de4ccb,action,C,C,True,3,C. starts the robot vacuum cleaner
+tc-multi-choice-1100397435-47a8a0,direction,A,A,True,4,A. to the right side of the screen
+tc-multi-choice-1100397435-573b8f,direction,B,A,False,4,A. straight line towards the screen
+tc-multi-choice-1100397435-37cd9e,direction,D,A,False,4,A. to the lower side of the screen
+tc-multi-choice-1100397435-804084,order,A,A,True,2,A. A person enters the screen and then the robot vacuum cleaner starts moving
+tc-multi-choice-1100397435-3a0298,order,A,A,True,2,A. A person enters the screen
+tc-multi-choice-1100397435-2d110d,order,B,B,True,2,B. The robot vacuum cleaner starts moving
+tc-multi-choice-1108534143-49824d,direction,C,C,True,3,C. walking out of a wigwam
+tc-multi-choice-1108534143-903064,direction,A,B,False,3,B. entering a wigwam
+tc-multi-choice-1108534143-dcc50a,direction,B,B,True,3,B. walking out of a wigwam
+tc-multi-choice-1034049020-952a59,action,C,C,True,3,C. painting a wall while walking
+tc-multi-choice-1034049020-af46ed,action,C,B,False,3,B. a girl is walking and cleaning a wall
+tc-multi-choice-1034049020-7586b8,action,C,C,True,3,C. painting a wall while walking
+tc-multi-choice-1034049020-c7b776,order,C,C,True,3,"C. Painting a wall while walking, then turning back"
+tc-multi-choice-1034049020-a5ed5e,order,B,B,True,3,"B. Painting a wall while walking, then turning back"
+tc-multi-choice-1034049020-ccc6cb,order,C,B,False,3,B. sitting down
+tc-multi-choice-1047368344-080ef6,direction,A,B,False,4,B. jumping around water
+tc-multi-choice-1047368344-536080,direction,B,B,True,3,B. towards the water
+tc-multi-choice-1047368344-3b4a1d,direction,A,A,True,3,A. towards the water
+tc-multi-choice-1047368344-61f797,order,B,B,True,4,B. taking off clothes and then jumping into water
+tc-multi-choice-1047368344-b78db3,order,A,A,True,3,A. taking off clothes
+tc-multi-choice-1047368344-f4a409,order,C,C,True,3,"C. taking off clothes, putting on clothes, jumping into water"
+tc-multi-choice-1060403198-a1983e,attribute_change,A,A,True,4,A. increasing height
+tc-multi-choice-1060403198-e43f1c,attribute_change,B,C,False,3,C. color
+tc-multi-choice-1060403198-7d70fd,attribute_change,B,B,True,4,B. growing in size
+tc-multi-choice-1100074677-016a23,order,D,B,False,4,B. tearing apart the paper note and then throwing it away
+tc-multi-choice-1100074677-032646,order,B,B,True,4,B. standing the paper note up and then writing something on the paper note
+tc-multi-choice-1100074677-3d7649,order,A,D,False,4,D. writing something on the paper note and then throwing it away
+tc-multi-choice-1100350201-a68519,order,C,D,False,4,"D. The little girl is drawn first, then the man gets erased and drawn"
+tc-multi-choice-1100350201-dd7f48,order,C,D,False,4,"D. The man is drawn first, then the little girl appears"
+tc-multi-choice-1100350201-5e8cd1,order,D,D,True,4,D. The little girl is drawn
+tc-multi-choice-1099109715-0f5608,attribute_change,B,C,False,4,C. decreasing
+tc-multi-choice-1099109715-26f7d5,attribute_change,B,B,True,4,B. increasing number
+tc-multi-choice-1099109715-5f9291,attribute_change,A,A,True,4,A. It is getting bigger.
+tc-multi-choice-1051211272-10bc42,attribute_change,C,C,True,3,C. gradually being eaten out and disappearing
+tc-multi-choice-1051211272-1ff384,attribute_change,C,C,True,3,C. Slowly diminishing as it is consumed
+tc-multi-choice-1051211272-a41603,attribute_change,B,B,True,3,B. it gradually disappears piece by piece
+tc-multi-choice-1059815936-639d04,attribute_change,A,C,False,3,C. changing from a flattened sheet into a wrinkled paper ball
+tc-multi-choice-1059815936-c1699e,attribute_change,C,C,True,3,C. unfolding
+tc-multi-choice-1059815936-883424,attribute_change,C,C,True,3,C. being flattened out
+tc-multi-choice-1086423566-f1e29c,order,B,B,True,4,B. Food is added into the bowl and then the bowl rotates
+tc-multi-choice-1086423566-a97853,order,A,A,True,4,A. Food is added into the bowl and then the bowl rotates
+tc-multi-choice-1086423566-3cbda0,order,C,B,False,4,B. The bowl rotates and then food is added into the bowl
+tc-multi-choice-1069611487-b2a2a0,order,C,B,False,3,"B. Pizza slices appear, then a paper box appears"
+tc-multi-choice-1069611487-ae5d8f,order,B,B,True,3,B. A paper box appears
+tc-multi-choice-1069611487-2bea74,order,B,A,False,3,A. Pizza slices being placed on the paper box
+tc-multi-choice-1100329207_reverse-232352,direction,B,D,False,4,D. moving forward
+tc-multi-choice-1100329207_reverse-898087,direction,C,D,False,4,D. forward
+tc-multi-choice-1100329207_reverse-e8ceef,direction,D,A,False,4,A. moving forward
+tc-multi-choice-1089201973_reverse-56e875,direction,B,A,False,3,A. moving from left to right
+tc-multi-choice-1089201973_reverse-cfcf67,direction,C,A,False,4,A. Rightwards
+tc-multi-choice-1089201973_reverse-e5c60b,direction,B,C,False,4,C. from left to right
+tc-multi-choice-1034736653_reverse-b06a88,direction,A,C,False,3,C. from left to right
+tc-multi-choice-1034736653_reverse-257cd7,direction,A,C,False,4,C. left
+tc-multi-choice-1034736653_reverse-e11abb,direction,C,A,False,4,A. from left to right
+tc-multi-choice-1084153195_reverse-4b62d8,direction,C,A,False,3,A. swimming towards the shore
+tc-multi-choice-1084153195_reverse-b0f99a,direction,C,B,False,3,B. towards the shore
+tc-multi-choice-1084153195_reverse-0acc85,direction,C,A,False,3,A. towards the shore
+tc-multi-choice-1081092839_reverse-28a8a6,direction,B,B,True,3,B. ascending
+tc-multi-choice-1081092839_reverse-c6db52,direction,B,B,True,3,B. rising
+tc-multi-choice-1081092839_reverse-e5ccd5,direction,B,C,False,3,C. rotating
+tc-multi-choice-1081092839_reverse-1ca69e,direction,B,A,False,3,A. downwards
+tc-multi-choice-1059462749_reverse-8657e0,direction,C,A,False,4,A. rightwards
+tc-multi-choice-1059462749_reverse-88461e,direction,C,C,True,4,C. climbing up
+tc-multi-choice-1059462749_reverse-7039e3,direction,B,D,False,4,D. descending
+tc-multi-choice-1088279109_reverse-aa2efa,direction,B,A,False,3,A. rising
+tc-multi-choice-1088279109_reverse-4daa16,direction,B,A,False,3,A. up
+tc-multi-choice-1088279109_reverse-be9979,direction,A,B,False,3,B. ascending
+tc-multi-choice-1088279109_reverse-da1d95,direction,B,A,False,3,A. up
+tc-multi-choice-1096612823_reverse-bd654e,direction,A,A,True,4,A. zooming out
+tc-multi-choice-1096612823_reverse-0e49ff,direction,D,A,False,4,A. panning right
+tc-multi-choice-1096612823_reverse-5668e0,direction,C,C,True,4,C. zooming out
+tc-multi-choice-1075484900_reverse-3b9e40,direction,B,C,False,4,C. Turning away from the man
+tc-multi-choice-1075484900_reverse-67b0fe,direction,D,B,False,4,B. Forward
+tc-multi-choice-1075484900_reverse-652e88,direction,D,C,False,4,C. Turning away from the man
+tc-multi-choice-1090578917_reverse-3d4978,direction,A,C,False,4,C. forward
+tc-multi-choice-1090578917_reverse-a3c187,direction,A,B,False,4,B. forwards
+tc-multi-choice-1090578917_reverse-23f86e,direction,B,A,False,4,A. counterclockwise
+tc-multi-choice-1075338140_reverse-fecab6,direction,D,C,False,4,C. rolling from left to right
+tc-multi-choice-1075338140_reverse-1fcf4c,direction,D,B,False,4,B. rolling from left to right
+tc-multi-choice-1075338140_reverse-912abe,direction,C,B,False,4,B. rolling from left to right
+tc-multi-choice-1067268403_reverse-63776e,direction,C,B,False,3,B. Rotating clockwise
+tc-multi-choice-1067268403_reverse-9d21ac,direction,C,B,False,3,B. Clockwise
+tc-multi-choice-1067268403_reverse-c7e4f9,direction,A,C,False,3,C. Clockwise
+tc-multi-choice-1067268403_reverse-09df34,direction,B,A,False,3,A. Clockwise
+tc-multi-choice-1096007487_reverse-ce07b3,direction,D,A,False,4,A. upward
+tc-multi-choice-1096007487_reverse-faed28,direction,C,D,False,4,D. expanding
+tc-multi-choice-1096007487_reverse-e24a12,direction,D,B,False,4,B. rotating clockwise
+tc-multi-choice-1095939659_reverse-ba97ce,direction,C,B,False,4,B. Clockwise
+tc-multi-choice-1095939659_reverse-476014,direction,B,A,False,4,A. Clockwise
+tc-multi-choice-1095939659_reverse-5a67a6,direction,D,B,False,4,B. Rotating clockwise
+tc-multi-choice-1098785169_reverse-0b779e,direction,A,A,True,4,A. counterclockwise
+tc-multi-choice-1098785169_reverse-265835,direction,B,B,True,4,B. counter clockwise
+tc-multi-choice-1098785169_reverse-af1c76,direction,B,B,True,4,B. counter clockwise
+tc-multi-choice-1099984801_reverse-13cf10,direction,A,C,False,3,C. moving towards the camera
+tc-multi-choice-1099984801_reverse-efa9f3,direction,D,D,True,4,D. away from the camera
+tc-multi-choice-1099984801_reverse-6a77c3,direction,A,B,False,4,B. in a circular motion
+tc-multi-choice-1099984801_reverse-066c94,attribute_change,C,A,False,3,A. staying the same
+tc-multi-choice-1099984801_reverse-c2dea9,attribute_change,C,A,False,3,A. getting darker
+tc-multi-choice-1099984801_reverse-8f96d1,attribute_change,C,A,False,3,A. getting darker
+tc-multi-choice-1082419672_reverse-e8ad2b,direction,B,B,True,3,B. flying forwards
+tc-multi-choice-1082419672_reverse-62aca6,direction,A,A,True,3,A. straight line
+tc-multi-choice-1082419672_reverse-91e812,direction,A,A,True,4,A. forward
+tc-multi-choice-1058985719_reverse-16755f,direction,C,D,False,4,D. left to right
+tc-multi-choice-1058985719_reverse-7e9bba,direction,D,A,False,4,A. anticlockwise
+tc-multi-choice-1058985719_reverse-415557,direction,B,A,False,4,A. vertically upwards
+tc-multi-choice-1055413730_reverse-39bb09,direction,C,C,True,4,C. Leftwards
+tc-multi-choice-1055413730_reverse-532705,direction,A,A,True,3,A. spinning to the left
+tc-multi-choice-1055413730_reverse-08d885,direction,D,B,False,4,B. towards the camera
+tc-multi-choice-1081684532_reverse-d8abb5,direction,A,C,False,4,C. flying towards the camera
+tc-multi-choice-1081684532_reverse-160f91,direction,D,D,True,4,D. away from the camera
+tc-multi-choice-1081684532_reverse-0bc81d,direction,C,C,True,3,C. away from the camera
+tc-multi-choice-23391142_reverse-8f941d,direction,C,D,False,4,D. To the right
+tc-multi-choice-23391142_reverse-b90184,direction,B,C,False,4,C. Zoom out
+tc-multi-choice-23391142_reverse-59cd48,direction,A,C,False,4,C. Away from the camera
+tc-multi-choice-1053758117_reverse-18f737,direction,A,A,True,3,A. Zoom out from a 3D digital brain
+tc-multi-choice-1053758117_reverse-19bb9f,direction,D,D,True,4,D. zooming out
+tc-multi-choice-1053758117_reverse-ae5dbb,direction,C,C,True,4,C. zooming out
+tc-multi-choice-1106668103_reverse-7b0361,direction,C,B,False,3,B. moving forward
+tc-multi-choice-1106668103_reverse-fb3241,direction,C,B,False,4,B. moving forward
+tc-multi-choice-1106668103_reverse-0cf1e6,direction,B,C,False,3,C. moving forward
+tc-multi-choice-1057163434_reverse-5f0f49,direction,A,B,False,4,B. putting it on top of the burger
+tc-multi-choice-1057163434_reverse-a94184,direction,B,C,False,4,C. putting it on top of the burger
+tc-multi-choice-1057163434_reverse-8f15c5,direction,B,C,False,3,C. inserting it inside the burger
+tc-multi-choice-1100319395_reverse-117601,direction,C,A,False,4,A. clockwise
+tc-multi-choice-1100319395_reverse-5643c2,direction,B,A,False,3,A. spinning clockwise
+tc-multi-choice-1100319395_reverse-d0c3d3,direction,B,B,True,4,B. anticlockwise
+tc-multi-choice-1101200293_reverse-a1c8c6,direction,A,A,True,4,A. counterclockwise
+tc-multi-choice-1101200293_reverse-b24bd9,direction,D,A,False,4,A. clockwise
+tc-multi-choice-1101200293_reverse-6d5e1c,direction,D,A,False,4,A. clockwise
+tc-multi-choice-1072453637_reverse-85e0d6,direction,D,B,False,4,B. panning downwards around a fighter jet
+tc-multi-choice-1072453637_reverse-0973b1,direction,A,C,False,4,C. Moving to the rear of a fighter jet
+tc-multi-choice-1072453637_reverse-894659,direction,D,B,False,4,B. Panning upward around a fighter jet
+tc-multi-choice-3396473605_reverse-f8a7d8,direction,A,C,False,4,C. from left to right
+tc-multi-choice-3396473605_reverse-d436c7,direction,B,D,False,4,D. all stars appear at the same time
+tc-multi-choice-3396473605_reverse-fae9c2,direction,A,A,True,4,A. from right to left
+tc-multi-choice-1086820415_reverse-94f63c,direction,A,B,False,4,B. moving horizontally towards the right side of the screen
+tc-multi-choice-1086820415_reverse-3c6463,direction,A,B,False,4,B. diagonally towards the bottom-right corner
+tc-multi-choice-1086820415_reverse-c4f20f,direction,C,D,False,4,D. expanding from the center
+tc-multi-choice-1073831006_reverse-8213a1,direction,A,B,False,3,B. from left to right
+tc-multi-choice-1073831006_reverse-5846d4,direction,D,A,False,4,A. from left to right relative to the camera
+tc-multi-choice-1073831006_reverse-6cc35d,direction,B,C,False,4,C. rightward
+tc-multi-choice-1024867412_reverse-dd8716,direction,A,C,False,4,C. Taking a right turn
+tc-multi-choice-1024867412_reverse-096182,direction,A,D,False,4,D. Forward
+tc-multi-choice-1024867412_reverse-e5e7a5,direction,A,A,True,4,A. Making a left turn
+tc-multi-choice-1076877854_reverse-aebb13,direction,D,B,False,4,B. Towards the camera
+tc-multi-choice-1076877854_reverse-c7958e,direction,B,A,False,4,A. Rotating
+tc-multi-choice-1076877854_reverse-0d352b,direction,A,B,False,4,B. Ascending and descending
+tc-multi-choice-1100468035_reverse-3a1859,direction,A,B,False,4,B. zooming forward
+tc-multi-choice-1100468035_reverse-894b27,direction,A,D,False,4,D. zooming forward
+tc-multi-choice-1100468035_reverse-c676fd,direction,A,C,False,4,C. zooming forward
+tc-multi-choice-1100468035_reverse-d10037,attribute_change,B,C,False,3,C. gradually opening
+tc-multi-choice-1100468035_reverse-e0d478,attribute_change,D,A,False,4,A. by gradually opening
+tc-multi-choice-1100468035_reverse-315051,attribute_change,D,A,False,4,A. opening
+tc-multi-choice-3411806181_reverse-3724ee,direction,A,C,False,3,C. Towards the car
+tc-multi-choice-3411806181_reverse-016de4,direction,B,C,False,3,C. plugging it into the car
+tc-multi-choice-3411806181_reverse-a4d453,direction,A,B,False,3,B. the car
+tc-multi-choice-1073914229_reverse-7f899c,direction,C,A,False,3,A. in the same direction
+tc-multi-choice-1073914229_reverse-f10140,direction,D,B,False,4,B. in the same direction
+tc-multi-choice-1073914229_reverse-ca3909,direction,B,D,False,4,D. moving towards each other
+tc-multi-choice-1093139559_reverse-3d3312,direction,D,A,False,4,A. Zooming into three football players
+tc-multi-choice-1093139559_reverse-66ea09,direction,C,C,True,4,C. Zooming out
+tc-multi-choice-1093139559_reverse-7e2f19,direction,C,D,False,4,D. Standing still
+tc-multi-choice-1093139559_reverse-e97c21,attribute_change,B,A,False,3,A. staying the same
+tc-multi-choice-1093139559_reverse-f63f74,attribute_change,A,C,False,3,C. intensifying
+tc-multi-choice-1093139559_reverse-7e5c95,attribute_change,C,B,False,3,B. becoming more visible
+tc-multi-choice-1080591311_reverse-03c926,direction,D,A,False,4,A. moving towards the right
+tc-multi-choice-1080591311_reverse-0b262d,direction,C,D,False,4,D. floating upwards
+tc-multi-choice-1080591311_reverse-3db8b5,direction,A,C,False,4,C. going towards the screen
+tc-multi-choice-3411228673_reverse-f7882a,direction,C,B,False,3,B. upwards among skyscraper buildings
+tc-multi-choice-3411228673_reverse-670706,direction,C,B,False,4,B. forwards
+tc-multi-choice-3411228673_reverse-bd43c8,direction,A,B,False,4,B. flying forwards
+tc-multi-choice-1093737353_reverse-655545,direction,B,A,False,4,A. panning to the right
+tc-multi-choice-1093737353_reverse-2aa416,direction,C,B,False,4,B. rightwards
+tc-multi-choice-1093737353_reverse-6faf49,direction,A,A,True,4,A. panning to the left
+tc-multi-choice-1017768724_reverse-0fec60,direction,B,A,False,4,A. moving upwards
+tc-multi-choice-1017768724_reverse-8a770e,direction,D,C,False,4,C. forward
+tc-multi-choice-1017768724_reverse-e6f707,direction,C,A,False,4,A. moving rightwards
+tc-multi-choice-1100117263_reverse-e7a3ad,direction,B,A,False,4,A. downward
+tc-multi-choice-1100117263_reverse-fdd30f,direction,D,B,False,4,B. sitting on the back of an adult lion
+tc-multi-choice-1100117263_reverse-77c405,direction,B,C,False,4,C. walking forward
+tc-multi-choice-1021488277_reverse-c6b1d0,direction,A,D,False,4,D. A person picks up the pineapple
+tc-multi-choice-1021488277_reverse-c13ee8,direction,A,B,False,4,B. The pineapple is being rotated by a person.
+tc-multi-choice-1021488277_reverse-fae69d,direction,D,A,False,4,A. The pineapple is rotated by a person.
+tc-multi-choice-1100397435_reverse-47a8a0,direction,B,A,False,4,A. to the right side of the screen
+tc-multi-choice-1100397435_reverse-573b8f,direction,C,A,False,4,A. straight line towards the screen
+tc-multi-choice-1100397435_reverse-37cd9e,direction,C,A,False,4,A. to the lower side of the screen
+tc-multi-choice-1108534143_reverse-49824d,direction,B,C,False,3,C. walking out of a wigwam
+tc-multi-choice-1108534143_reverse-903064,direction,B,B,True,3,B. entering a wigwam
+tc-multi-choice-1108534143_reverse-dcc50a,direction,A,B,False,3,B. walking out of a wigwam
+tc-multi-choice-1047368344_reverse-080ef6,direction,D,B,False,4,B. jumping around water
+tc-multi-choice-1047368344_reverse-536080,direction,C,B,False,3,B. towards the water
+tc-multi-choice-1047368344_reverse-3b4a1d,direction,B,A,False,3,A. towards the water
+tc-multi-choice-1050618460_reverse-85cdb7,attribute_change,A,B,False,4,B. shrinking and wilting
+tc-multi-choice-1050618460_reverse-a09a8d,attribute_change,B,D,False,4,D. from bud to full bloom
+tc-multi-choice-1050618460_reverse-a51c54,attribute_change,D,A,False,4,A. reaching full maturity
+tc-multi-choice-1083113449_reverse-c34b3f,attribute_change,A,A,True,3,A. lightening up
+tc-multi-choice-1083113449_reverse-98a034,attribute_change,C,B,False,3,B. getting darker
+tc-multi-choice-1083113449_reverse-8e06ee,attribute_change,A,B,False,3,B. growing dimmer
+tc-multi-choice-1091143117_reverse-a02fa1,attribute_change,D,B,False,4,B. turning red
+tc-multi-choice-1091143117_reverse-57ab49,attribute_change,D,B,False,4,B. from closed to open
+tc-multi-choice-1091143117_reverse-ebfc46,attribute_change,A,C,False,4,C. from closed to open
+tc-multi-choice-1098153561_reverse-dbd7aa,attribute_change,D,C,False,4,C. changing color from green to red
+tc-multi-choice-1098153561_reverse-23f810,attribute_change,A,C,False,3,C. green
+tc-multi-choice-1098153561_reverse-517c69,attribute_change,C,B,False,3,B. red
+tc-multi-choice-1059072773_reverse-19bdca,attribute_change,D,A,False,4,A. melting
+tc-multi-choice-1059072773_reverse-b99256,attribute_change,D,C,False,4,C. turning into liquid
+tc-multi-choice-1059072773_reverse-eb300b,attribute_change,B,C,False,3,C. melting
+tc-multi-choice-1093573255_reverse-b89cbb,attribute_change,A,A,True,4,A. wilting
+tc-multi-choice-1093573255_reverse-a5bc1a,attribute_change,A,C,False,4,C. reviving
+tc-multi-choice-1093573255_reverse-9be1e5,attribute_change,A,C,False,4,C. reviving
+tc-multi-choice-1077146132_reverse-107a69,attribute_change,B,B,True,3,B. turning darker
+tc-multi-choice-1077146132_reverse-79f2ed,attribute_change,A,B,False,3,B. remaining constant
+tc-multi-choice-1077146132_reverse-c51f2f,attribute_change,C,A,False,3,A. maintaining steady brightness
+tc-multi-choice-1086688682_reverse-db941d,attribute_change,D,A,False,4,A. From red to green
+tc-multi-choice-1086688682_reverse-31c229,attribute_change,A,A,True,4,A. Changing color sequence
+tc-multi-choice-1086688682_reverse-362250,attribute_change,D,C,False,4,C. Transitioning from red to green
+tc-multi-choice-1099738787_reverse-94fda8,attribute_change,C,B,False,3,B. falling apart
+tc-multi-choice-1099738787_reverse-fd4a27,attribute_change,A,A,True,4,A. rebuilding
+tc-multi-choice-1099738787_reverse-424993,attribute_change,B,D,False,4,D. intact
+tc-multi-choice-1094219575_reverse-3d5f14,attribute_change,C,D,False,4,D. wilting
+tc-multi-choice-1094219575_reverse-8612c9,attribute_change,D,D,True,4,D. blooming
+tc-multi-choice-1094219575_reverse-093f93,attribute_change,B,C,False,4,C. changing from full blossom to withered
+tc-multi-choice-1067427023_reverse-5ba034,attribute_change,A,B,False,3,B. melting
+tc-multi-choice-1067427023_reverse-68749c,attribute_change,B,B,True,3,B. growing in size
+tc-multi-choice-1067427023_reverse-b9e285,attribute_change,A,B,False,3,B. melting
+tc-multi-choice-1093948229_reverse-03e4ac,attribute_change,B,A,False,4,A. melting
+tc-multi-choice-1093948229_reverse-0260de,attribute_change,D,C,False,4,C. melting
+tc-multi-choice-1093948229_reverse-ff060f,attribute_change,A,B,False,4,B. melting
+tc-multi-choice-1049965795_reverse-ed7e6a,attribute_change,A,A,True,4,A. turning off
+tc-multi-choice-1049965795_reverse-94d2f7,attribute_change,A,C,False,4,C. light up
+tc-multi-choice-1049965795_reverse-a7e86b,attribute_change,B,D,False,4,D. light up
+tc-multi-choice-1052364490_reverse-c9c548,attribute_change,C,B,False,3,B. increasing
+tc-multi-choice-1052364490_reverse-bd559e,attribute_change,A,B,False,3,B. growing
+tc-multi-choice-1052364490_reverse-c012f2,attribute_change,C,B,False,3,B. growing
+tc-multi-choice-1080990179_reverse-2a2437,attribute_change,C,B,False,3,B. shrinking and drying out
+tc-multi-choice-1080990179_reverse-75b336,attribute_change,C,B,False,3,B. remaining in the same shape
+tc-multi-choice-1080990179_reverse-3ab7dc,attribute_change,A,A,True,3,A. swelling and becoming juicy
+tc-multi-choice-1077575504_reverse-63edaf,attribute_change,D,B,False,4,B. growing
+tc-multi-choice-1077575504_reverse-49a578,attribute_change,A,D,False,4,D. dissolving
+tc-multi-choice-1077575504_reverse-4ced2f,attribute_change,D,D,True,4,D. becoming smaller
+tc-multi-choice-23370985_reverse-0c263d,attribute_change,B,B,True,3,B. melting
+tc-multi-choice-23370985_reverse-964376,attribute_change,A,C,False,4,C. growing in size
+tc-multi-choice-23370985_reverse-217c01,attribute_change,C,C,True,4,C. melting
+tc-multi-choice-1055981522_reverse-05f84f,attribute_change,D,C,False,4,C. turning into spheres
+tc-multi-choice-1055981522_reverse-291cfa,attribute_change,B,C,False,4,C. remaining as cubes
+tc-multi-choice-1055981522_reverse-0e9632,attribute_change,A,C,False,4,C. spheres
+tc-multi-choice-1081734740_reverse-9937d5,attribute_change,D,A,False,4,A. It is turning from green to yellow
+tc-multi-choice-1081734740_reverse-f46e6c,attribute_change,B,C,False,3,C. Yellow
+tc-multi-choice-1081734740_reverse-63697a,attribute_change,D,C,False,4,C. It is becoming yellow
+tc-multi-choice-1093719871_reverse-c73fb3,attribute_change,D,D,True,4,D. turning from full blossom to withered
+tc-multi-choice-1093719871_reverse-dd2c28,attribute_change,B,A,False,4,A. from small buds to big flowers
+tc-multi-choice-1093719871_reverse-25a15c,attribute_change,B,D,False,4,D. fully bloomed
+tc-multi-choice-1055973887_reverse-a49a6d,attribute_change,B,B,True,3,B. getting smaller
+tc-multi-choice-1055973887_reverse-0ab2ac,attribute_change,C,B,False,3,B. expanding out
+tc-multi-choice-1055973887_reverse-9f9408,attribute_change,B,C,False,3,C. growing in size
+tc-multi-choice-1098710341_reverse-d1f687,attribute_change,B,B,True,4,B. It is going from full of water to empty
+tc-multi-choice-1098710341_reverse-32ba9f,attribute_change,D,A,False,4,A. It is broken into pieces
+tc-multi-choice-1098710341_reverse-4d1361,attribute_change,A,A,True,4,A. Water was disappearing from the glass
+tc-multi-choice-1099116143_reverse-6d29b6,attribute_change,A,B,False,4,B. White foam appears on the surface
+tc-multi-choice-1099116143_reverse-6930a6,attribute_change,C,A,False,3,A. White foam appears on the surface
+tc-multi-choice-1099116143_reverse-31f250,attribute_change,C,A,False,4,A. White foam appears on the surface
+tc-multi-choice-1025623079_reverse-ebad95,attribute_change,B,C,False,4,C. in construction
+tc-multi-choice-1025623079_reverse-c2d279,attribute_change,C,A,False,4,A. in construction
+tc-multi-choice-1025623079_reverse-25c59c,attribute_change,C,B,False,4,B. collapsing
+tc-multi-choice-1063373449_reverse-3a83c6,attribute_change,C,B,False,4,B. mutating into a new strain
+tc-multi-choice-1063373449_reverse-5a59b9,attribute_change,D,C,False,4,C. avoiding them by hiding in cells
+tc-multi-choice-1063373449_reverse-38e606,attribute_change,A,D,False,4,D. it replicates
+tc-multi-choice-1062609286_reverse-b6b54f,attribute_change,A,A,True,3,A. decreasing
+tc-multi-choice-1062609286_reverse-544b83,attribute_change,C,C,True,3,C. decreasing
+tc-multi-choice-1062609286_reverse-2e4347,attribute_change,A,A,True,3,A. decreasing
+tc-multi-choice-1060403198_reverse-a1983e,attribute_change,B,A,False,4,A. increasing height
+tc-multi-choice-1060403198_reverse-e43f1c,attribute_change,B,C,False,3,C. color
+tc-multi-choice-1060403198_reverse-7d70fd,attribute_change,D,B,False,4,B. growing in size
+tc-multi-choice-1099109715_reverse-0f5608,attribute_change,C,C,True,4,C. decreasing
+tc-multi-choice-1099109715_reverse-26f7d5,attribute_change,A,B,False,4,B. increasing number
+tc-multi-choice-1099109715_reverse-5f9291,attribute_change,B,A,False,4,A. It is getting bigger.
+tc-multi-choice-1051211272_reverse-10bc42,attribute_change,A,C,False,3,C. gradually being eaten out and disappearing
+tc-multi-choice-1051211272_reverse-1ff384,attribute_change,A,C,False,3,C. Slowly diminishing as it is consumed
+tc-multi-choice-1051211272_reverse-a41603,attribute_change,A,B,False,3,B. it gradually disappears piece by piece
+tc-multi-choice-1059815936_reverse-639d04,attribute_change,C,C,True,3,C. changing from a flattened sheet into a wrinkled paper ball
+tc-multi-choice-1059815936_reverse-c1699e,attribute_change,A,C,False,3,C. unfolding
+tc-multi-choice-1059815936_reverse-883424,attribute_change,B,C,False,3,C. being flattened out
+tc-multi-choice-1059718130_concat_0-1fea1b,speed,C,C,True,3,C. rising at the same speed as the sun below
+tc-multi-choice-1059718130_concat_0-5f39c7,speed,B,B,True,3,B. Both suns are rising at the same speed
+tc-multi-choice-1059718130_concat_0-619c4a,speed,B,B,True,3,B. The sun above and the sun below have the same speed
+tc-multi-choice-1059718130_concat_1-b7ad48,speed,B,C,False,3,C. rising at the same speed as the sun below
+tc-multi-choice-1059718130_concat_1-7853fa,speed,C,B,False,3,B. Both suns are rising at the same speed
+tc-multi-choice-1059718130_concat_1-9cc281,speed,C,B,False,3,B. The sun above and the sun below have the same speed
+tc-multi-choice-1059718130_concat_2-7a4c18,speed,C,C,True,3,C. rising faster than the sun below
+tc-multi-choice-1059718130_concat_2-357f7f,speed,C,A,False,3,A. Both suns are rising at the same speed
+tc-multi-choice-1059718130_concat_2-619c4a,speed,C,B,False,3,B. The sun above and the sun below have the same speed
+tc-multi-choice-1098153561_concat_0-9e190d,speed,B,B,True,3,B. at the same speed as the forest below
+tc-multi-choice-1098153561_concat_0-99a16e,speed,A,C,False,3,C. it changes color faster than the forest below
+tc-multi-choice-1098153561_concat_0-24ca4b,speed,C,B,False,3,B. Slower
+tc-multi-choice-1098153561_concat_1-5b1207,speed,A,B,False,3,B. faster than the forest below
+tc-multi-choice-1098153561_concat_1-c986c6,speed,C,A,False,3,A. it changes color faster than the forest below
+tc-multi-choice-1098153561_concat_1-24ca4b,speed,B,B,True,3,B. Slower
+tc-multi-choice-1098153561_concat_2-4cfcf6,speed,A,B,False,3,B. slower than the forest below
+tc-multi-choice-1098153561_concat_2-03321b,speed,B,B,True,3,B. it changes color faster than the forest below
+tc-multi-choice-1098153561_concat_2-24ca4b,speed,A,B,False,3,B. Slower
+tc-multi-choice-1059462749_concat_0-e97265,speed,C,B,False,3,B. Climbing slower than the person below
+tc-multi-choice-1059462749_concat_0-a19a07,speed,B,B,True,3,B. The person above and below are moving at the same speed
+tc-multi-choice-1059462749_concat_0-eb0da8,speed,B,B,True,3,B. climbing at the same speed
+tc-multi-choice-1059462749_concat_1-0f05aa,speed,A,A,True,3,A. Climbing slower than the person below
+tc-multi-choice-1059462749_concat_1-a19a07,speed,C,B,False,3,B. The person above and below are moving at the same speed
+tc-multi-choice-1059462749_concat_1-1a4086,speed,B,A,False,3,A. climbing at the same speed
+tc-multi-choice-1059462749_concat_2-57f24e,speed,B,C,False,3,C. Climbing slower than the person below
+tc-multi-choice-1059462749_concat_2-4c597a,speed,A,B,False,3,B. The person above is moving slower than the person below
+tc-multi-choice-1059462749_concat_2-eb0da8,speed,A,B,False,3,B. climbing at the same speed
+tc-multi-choice-1059072773_concat_0-4a076e,speed,A,C,False,3,C. melting slower than the ice cream below
+tc-multi-choice-1059072773_concat_0-a6d77f,speed,C,B,False,3,B. melting faster
+tc-multi-choice-1059072773_concat_0-800b2a,speed,C,B,False,3,B. The ice cream above is melting faster than the ice cream below.
+tc-multi-choice-1059072773_concat_1-7bcfd1,speed,A,B,False,3,B. melting faster than the ice cream below
+tc-multi-choice-1059072773_concat_1-f6e7b9,speed,C,A,False,3,A. melting faster
+tc-multi-choice-1059072773_concat_1-e8fabd,speed,C,B,False,3,B. The ice cream above is melting faster than the ice cream below.
+tc-multi-choice-1059072773_concat_2-4a076e,speed,B,C,False,3,C. melting slower than the ice cream below
+tc-multi-choice-1059072773_concat_2-d078b6,speed,C,C,True,3,C. melting faster
+tc-multi-choice-1059072773_concat_2-ffab1f,speed,C,C,True,3,C. The ice cream above is melting faster than the ice cream below.
+tc-multi-choice-1090578917_concat_0-7c7428,speed,A,C,False,3,C. Faster than the man below
+tc-multi-choice-1090578917_concat_0-76b55c,speed,B,C,False,3,C. Faster speed
+tc-multi-choice-1090578917_concat_0-88684e,speed,C,B,False,3,B. The man above
+tc-multi-choice-1090578917_concat_1-7c7428,speed,B,C,False,3,C. Faster than the man below
+tc-multi-choice-1090578917_concat_1-d13157,speed,C,B,False,3,B. The same speed
+tc-multi-choice-1090578917_concat_1-88684e,speed,B,B,True,3,B. The man above
+tc-multi-choice-1090578917_concat_2-9ca6cd,speed,B,C,False,3,C. Slower than the man below
+tc-multi-choice-1090578917_concat_2-1e636b,speed,B,B,True,3,B. Faster speed
+tc-multi-choice-1090578917_concat_2-467a97,speed,B,C,False,3,C. The man above
+tc-multi-choice-1075338140_concat_0-57adbb,speed,C,C,True,3,C. moving at the same speed as the ball below
+tc-multi-choice-1075338140_concat_0-218071,speed,C,B,False,3,B. the ball above
+tc-multi-choice-1075338140_concat_0-0eb277,speed,C,B,False,3,B. faster
+tc-multi-choice-1075338140_concat_1-f6b073,speed,C,B,False,3,B. moving at the same speed as the ball below
+tc-multi-choice-1075338140_concat_1-f19a5d,speed,C,B,False,3,B. the ball above
+tc-multi-choice-1075338140_concat_1-dbdf55,speed,A,C,False,3,C. faster
+tc-multi-choice-1075338140_concat_2-9ba6c6,speed,B,A,False,3,A. moving at the same speed as the ball below
+tc-multi-choice-1075338140_concat_2-c7a95c,speed,C,B,False,3,B. the ball below
+tc-multi-choice-1075338140_concat_2-723a1d,speed,C,B,False,3,B. slower
+tc-multi-choice-1077575504_concat_0-d707b7,speed,A,A,True,3,A. growing at the same speed as the pile of salt below
+tc-multi-choice-1077575504_concat_0-d8e3d3,speed,C,A,False,3,A. faster
+tc-multi-choice-1077575504_concat_0-34283a,speed,B,B,True,3,B. Growing at the same rate
+tc-multi-choice-1077575504_concat_1-517dcb,speed,B,C,False,3,C. growing at the same speed as the pile of salt below
+tc-multi-choice-1077575504_concat_1-014b60,speed,C,A,False,3,A. faster
+tc-multi-choice-1077575504_concat_1-40cd07,speed,B,B,True,3,B. Growing slower
+tc-multi-choice-1077575504_concat_2-671b6d,speed,C,A,False,3,A. growing at the same speed as the pile of salt below
+tc-multi-choice-1077575504_concat_2-014b60,speed,A,A,True,3,A. faster
+tc-multi-choice-1077575504_concat_2-caa7e4,speed,C,B,False,3,B. Growing at the same rate
+tc-multi-choice-1100319395_concat_0-4b35ff,speed,C,C,True,3,C. rotating at the same speed as the white circle below
+tc-multi-choice-1100319395_concat_0-8fb4ad,speed,C,C,True,3,"C. No, it's rotating at the same speed"
+tc-multi-choice-1100319395_concat_0-fc9f06,speed,A,C,False,3,C. It's faster
+tc-multi-choice-1100319395_concat_1-9f2479,speed,A,B,False,3,B. rotating at the same speed as the white circle below
+tc-multi-choice-1100319395_concat_1-4c6f5f,speed,B,A,False,3,"A. No, it's rotating at the same speed"
+tc-multi-choice-1100319395_concat_1-fc9f06,speed,C,C,True,3,C. It's faster
+tc-multi-choice-1100319395_concat_2-794f1c,speed,A,B,False,3,B. rotating at the same speed as the white circle below
+tc-multi-choice-1100319395_concat_2-555640,speed,C,A,False,3,"A. No, it's rotating at the same speed"
+tc-multi-choice-1100319395_concat_2-dea05e,speed,C,B,False,3,B. It rotates at the same speed
+tc-multi-choice-1086820415_concat_0-6e9a98,speed,A,A,True,3,A. Moving at the same speed as the wave below
+tc-multi-choice-1086820415_concat_0-783ae8,speed,B,B,True,3,B. Both waves are moving at the same speed
+tc-multi-choice-1086820415_concat_0-cc0862,speed,B,B,True,3,B. Equal
+tc-multi-choice-1086820415_concat_1-b08b8d,speed,A,A,True,3,A. Moving faster than the wave below
+tc-multi-choice-1086820415_concat_1-783ae8,speed,C,B,False,3,B. Both waves are moving at the same speed
+tc-multi-choice-1086820415_concat_1-aaa568,speed,C,A,False,3,A. Equal
+tc-multi-choice-1086820415_concat_2-4a04e2,speed,B,A,False,3,A. Moving at the same speed as the wave below
+tc-multi-choice-1086820415_concat_2-ee0ace,speed,B,C,False,3,C. Both waves are moving at the same speed
+tc-multi-choice-1086820415_concat_2-aaa568,speed,B,A,False,3,A. Equal
+tc-multi-choice-1096238125_concat_0-5ac8c5,speed,C,A,False,3,A. slower than the two people below
+tc-multi-choice-1096238125_concat_0-ecfc3b,speed,A,B,False,3,B. faster
+tc-multi-choice-1096238125_concat_0-f2944c,speed,B,B,True,3,B. at the same speed
+tc-multi-choice-1096238125_concat_1-9a9eed,speed,C,B,False,3,B. at the same speed as the two people below
+tc-multi-choice-1096238125_concat_1-2da669,speed,B,B,True,3,B. faster
+tc-multi-choice-1096238125_concat_1-c7a99a,speed,B,A,False,3,A. slower
+tc-multi-choice-1096238125_concat_2-ff01c5,speed,B,B,True,3,B. slower than the two people below
+tc-multi-choice-1096238125_concat_2-583d36,speed,B,B,True,3,B. slower
+tc-multi-choice-1096238125_concat_2-a9974a,speed,B,B,True,3,B. slower
+tc-multi-choice-1056433484_concat_0-dea598,speed,B,B,True,3,B. rotates at the same speed as the earth below
+tc-multi-choice-1056433484_concat_0-0df104,speed,C,C,True,3,C. It is the same.
+tc-multi-choice-1056433484_concat_0-685f1a,speed,C,C,True,3,C. It rotates at the same speed as the earth below.
+tc-multi-choice-1056433484_concat_1-947524,speed,C,B,False,3,B. rotates at the same speed as the earth below
+tc-multi-choice-1056433484_concat_1-37e26c,speed,A,B,False,3,B. It is the same.
+tc-multi-choice-1056433484_concat_1-685f1a,speed,B,C,False,3,C. It rotates at the same speed as the earth below.
+tc-multi-choice-1056433484_concat_2-947524,speed,A,B,False,3,B. rotates at the same speed as the earth below
+tc-multi-choice-1056433484_concat_2-0df104,speed,B,C,False,3,C. It is the same.
+tc-multi-choice-1056433484_concat_2-acb929,speed,B,B,True,3,B. It rotates faster than the earth below.
+tc-multi-choice-15695290_concat_0-13e84e,speed,B,B,True,3,B. at the same speed as the person below
+tc-multi-choice-15695290_concat_0-f8afff,speed,B,C,False,3,C. more rapidly
+tc-multi-choice-15695290_concat_0-5d6a56,speed,A,A,True,3,A. They draw at an equal rate
+tc-multi-choice-15695290_concat_1-13e84e,speed,C,B,False,3,B. at the same speed as the person below
+tc-multi-choice-15695290_concat_1-e92c52,speed,C,A,False,3,A. more rapidly
+tc-multi-choice-15695290_concat_1-871952,speed,C,B,False,3,B. They draw at an equal rate
+tc-multi-choice-15695290_concat_2-d5afd5,speed,C,B,False,3,B. at the same speed as the person below
+tc-multi-choice-15695290_concat_2-7a815f,speed,B,B,True,3,B. more rapidly
+tc-multi-choice-15695290_concat_2-2d5ab3,speed,C,B,False,3,B. They draw at an equal rate
+tc-multi-choice-1047368344_concat_0-a44b2a,speed,A,A,True,3,A. running at the same speed as the girl below
+tc-multi-choice-1047368344_concat_0-7e0998,speed,A,C,False,3,C. faster
+tc-multi-choice-1047368344_concat_0-130b9e,speed,B,B,True,3,B. the same speed
+tc-multi-choice-1047368344_concat_1-c92ab2,speed,A,B,False,3,B. running at the same speed as the girl below
+tc-multi-choice-1047368344_concat_1-1e32b7,speed,B,A,False,3,A. faster
+tc-multi-choice-1047368344_concat_1-5c07d2,speed,A,B,False,3,B. faster
+tc-multi-choice-1047368344_concat_2-a44b2a,speed,C,A,False,3,A. running at the same speed as the girl below
+tc-multi-choice-1047368344_concat_2-8fb11e,speed,B,B,True,3,B. faster
+tc-multi-choice-1047368344_concat_2-45f74c,speed,C,B,False,3,B. the same speed
+tc-multi-choice-1060403198_concat_0-c477b8,speed,C,A,False,3,A. growing slower than the tree below
+tc-multi-choice-1060403198_concat_0-8dd2d0,speed,B,A,False,3,A. slower
+tc-multi-choice-1060403198_concat_0-be9421,speed,A,B,False,3,B. the tree above
+tc-multi-choice-1060403198_concat_1-2df56e,speed,C,B,False,3,B. growing slower than the tree below
+tc-multi-choice-1060403198_concat_1-059f77,speed,A,A,True,3,A. faster
+tc-multi-choice-1060403198_concat_1-be9421,speed,B,B,True,3,B. the tree above
+tc-multi-choice-1060403198_concat_2-d02039,speed,C,C,True,3,C. growing slower than the tree below
+tc-multi-choice-1060403198_concat_2-8dd2d0,speed,A,A,True,3,A. slower
+tc-multi-choice-1060403198_concat_2-7fecbd,speed,A,A,True,3,A. the tree below
+tc-multi-choice-1100058499_concat_0-84182d,speed,B,B,True,3,B. jumping rope at the same speed
+tc-multi-choice-1100058499_concat_0-fcf7d7,speed,A,C,False,3,C. faster
+tc-multi-choice-1100058499_concat_0-634352,speed,B,B,True,3,B. both are jumping rope at the same speed
+tc-multi-choice-1100058499_concat_1-12eaaf,speed,B,C,False,3,C. jumping rope at the same speed
+tc-multi-choice-1100058499_concat_1-fcf7d7,speed,B,C,False,3,C. faster
+tc-multi-choice-1100058499_concat_1-7dba13,speed,A,C,False,3,C. both are jumping rope at the same speed
+tc-multi-choice-1100058499_concat_2-12eaaf,speed,A,C,False,3,C. jumping rope at the same speed
+tc-multi-choice-1100058499_concat_2-fcf7d7,speed,C,C,True,3,C. faster
+tc-multi-choice-1100058499_concat_2-7dba13,speed,B,C,False,3,C. both are jumping rope at the same speed
+tc-multi-choice-1092813279_concat_0-fa6f15,speed,B,C,False,3,C. the woman above
+tc-multi-choice-1092813279_concat_0-cfaa78,speed,A,A,True,3,A. same speed
+tc-multi-choice-1092813279_concat_0-105890,speed,A,B,False,3,B. faster
+tc-multi-choice-1092813279_concat_1-514550,speed,B,B,True,3,B. the woman above
+tc-multi-choice-1092813279_concat_1-21aac3,speed,B,C,False,3,C. same speed
+tc-multi-choice-1092813279_concat_1-65c0ee,speed,C,A,False,3,A. faster
+tc-multi-choice-1092813279_concat_2-e83e43,speed,C,B,False,3,B. two women doing push ups at the same speed
+tc-multi-choice-1092813279_concat_2-cfaa78,speed,B,A,False,3,A. same speed
+tc-multi-choice-1092813279_concat_2-65c0ee,speed,A,A,True,3,A. faster
+tc-multi-choice-1084518106_concat_0-fcb62d,speed,A,B,False,3,B. driving faster than the truck below
+tc-multi-choice-1084518106_concat_0-1365dc,speed,A,C,False,3,C. faster
+tc-multi-choice-1084518106_concat_0-0ced4e,speed,C,C,True,3,C. they move a the same speed
+tc-multi-choice-1084518106_concat_1-86497e,speed,B,B,True,3,B. driving faster than the truck below
+tc-multi-choice-1084518106_concat_1-518d88,speed,A,A,True,3,A. faster
+tc-multi-choice-1084518106_concat_1-dc911d,speed,C,B,False,3,B. they move at the same speed
+tc-multi-choice-1084518106_concat_2-5a70cf,speed,B,C,False,3,C. driving at the same speed as the truck below
+tc-multi-choice-1084518106_concat_2-c0d1a8,speed,C,B,False,3,B. faster
+tc-multi-choice-1084518106_concat_2-0ced4e,speed,B,C,False,3,C. they move a the same speed
+tc-multi-choice-1062609286_concat_0-4df1a2,speed,C,A,False,3,A. increasing at a slower speed than the battery charge below
+tc-multi-choice-1062609286_concat_0-01ba6f,speed,C,B,False,3,B. slower than the battery charge below
+tc-multi-choice-1062609286_concat_0-9e676a,speed,C,B,False,3,B. slower
+tc-multi-choice-1062609286_concat_1-beed31,speed,C,B,False,3,B. increasing at the same speed as the battery charge below
+tc-multi-choice-1062609286_concat_1-7c63d2,speed,C,B,False,3,B. faster than the battery charge below
+tc-multi-choice-1062609286_concat_1-a492ef,speed,B,B,True,3,B. slower
+tc-multi-choice-1062609286_concat_2-ab052f,speed,A,B,False,3,B. increasing at a slower speed than the battery charge below
+tc-multi-choice-1062609286_concat_2-6d2a4f,speed,B,B,True,3,B. faster than the battery charge below
+tc-multi-choice-1062609286_concat_2-a492ef,speed,C,B,False,3,B. slower
+tc-multi-choice-1111601171_reverse-cb8bea,attribute_change,B,D,False,4,D. It is staying in the same color.
+tc-multi-choice-1111601171_reverse-54e41c,attribute_change,B,A,False,4,A. Red
+tc-multi-choice-1111601171_reverse-25e729,attribute_change,D,B,False,4,B. It is changing from green to blue.
+tc-multi-choice-1086105089_reverse-c4ed7c,attribute_change,C,A,False,3,A. being constructed
+tc-multi-choice-1086105089_reverse-7c602f,attribute_change,B,C,False,3,C. growing taller
+tc-multi-choice-1086105089_reverse-b41e39,attribute_change,C,B,False,3,B. renovating
+tc-multi-choice-1058498242_reverse-b27ea3,attribute_change,D,A,False,4,A. changing from a flat surface into a cuboid
+tc-multi-choice-1058498242_reverse-e8cf12,attribute_change,C,A,False,4,A. changing from a sphere into a cuboid
+tc-multi-choice-1058498242_reverse-f0559e,attribute_change,B,B,True,4,B. a cuboid
+tc-multi-choice-1082268005_reverse-3abbaa,attribute_change,B,B,True,3,B. disassembling and disappearing
+tc-multi-choice-1082268005_reverse-b22624,attribute_change,A,C,False,3,C. it is spinning
+tc-multi-choice-1082268005_reverse-c2111a,attribute_change,A,A,True,3,A. it is disassembling and disappearing
+tc-multi-choice-1070711428_reverse-99535e,attribute_change,A,B,False,4,B. breaking and falling in water
+tc-multi-choice-1070711428_reverse-ba1503,attribute_change,C,D,False,4,D. becoming shorter
+tc-multi-choice-1070711428_reverse-9164c1,attribute_change,C,B,False,4,B. breaking and falling in water
+tc-multi-choice-1057447372_reverse-96c2ff,attribute_change,A,B,False,3,B. staying the same brightness
+tc-multi-choice-1057447372_reverse-2237e0,attribute_change,C,A,False,3,A. becoming brighter
+tc-multi-choice-1057447372_reverse-47890a,attribute_change,B,A,False,3,A. turning brighter
+tc-multi-choice-1053334574_reverse-3dc19d,attribute_change,C,D,False,4,D. expanding from the center
+tc-multi-choice-1053334574_reverse-0be410,attribute_change,C,C,True,4,C. contracting towards the center
+tc-multi-choice-1053334574_reverse-f3beb2,attribute_change,B,B,True,3,B. contracting into the center
+tc-multi-choice-1016172301_reverse-b2fbfa,attribute_change,A,B,False,3,B. being constructed
+tc-multi-choice-1016172301_reverse-d0a64c,attribute_change,B,A,False,3,A. being constructed
+tc-multi-choice-1016172301_reverse-b8d431,attribute_change,B,A,False,3,A. being constructed
+tc-multi-choice-1084736389_reverse-16dc20,attribute_change,C,A,False,4,A. Aging
+tc-multi-choice-1084736389_reverse-bddabf,attribute_change,A,B,False,4,B. It gets younger
+tc-multi-choice-1084736389_reverse-04352e,attribute_change,C,C,True,4,C. Human
+tc-multi-choice-1054494542_reverse-e8ff07,attribute_change,C,A,False,4,A. changing from pink to green
+tc-multi-choice-1054494542_reverse-50bfa4,attribute_change,C,A,False,4,A. turning blue
+tc-multi-choice-1054494542_reverse-018260,attribute_change,C,B,False,4,B. changing from pink to green
+tc-multi-choice-1055194940_reverse-035f37,attribute_change,A,D,False,4,D. transforming from pupa into butterfly
+tc-multi-choice-1055194940_reverse-aff2c6,attribute_change,A,A,True,4,A. pupa
+tc-multi-choice-1055194940_reverse-252935,attribute_change,D,A,False,4,A. transforming from pupa into butterfly
+tc-multi-choice-1079384099_reverse-1bb93f,attribute_change,D,B,False,4,B. It is transforming from a triangle into the shape of a heart
+tc-multi-choice-1079384099_reverse-e81b24,attribute_change,D,D,True,4,D. A square
+tc-multi-choice-1079384099_reverse-800aa6,attribute_change,A,D,False,4,D. From square to flower
+tc-multi-choice-1099811331_reverse-0c6cec,attribute_change,A,B,False,4,B. gradually appearing
+tc-multi-choice-1099811331_reverse-2357c1,attribute_change,A,C,False,4,C. gradually appearing
+tc-multi-choice-1099811331_reverse-9b12b1,attribute_change,A,C,False,4,C. gradually appearing
+tc-multi-choice-1093340469_reverse-12f963,attribute_change,B,A,False,3,A. staying the same brightness
+tc-multi-choice-1093340469_reverse-0a08e7,attribute_change,C,C,True,3,C. brightening
+tc-multi-choice-1093340469_reverse-e81b61,attribute_change,A,B,False,3,B. brightening up
+tc-multi-choice-1111601171-97b403,attribute_change,A,D,False,4,D. It is staying in the same color.
+tc-multi-choice-1111601171-54e41c,attribute_change,C,A,False,4,A. Red
+tc-multi-choice-1111601171-f1890f,attribute_change,A,B,False,4,B. It is staying in the same color.
+tc-multi-choice-1086105089-f394aa,attribute_change,A,A,True,3,A. being constructed
+tc-multi-choice-1086105089-a81f3d,attribute_change,A,A,True,3,A. growing taller
+tc-multi-choice-1086105089-ccc141,attribute_change,B,C,False,3,C. renovating
+tc-multi-choice-1058498242-0ecb13,attribute_change,C,C,True,4,C. changing from a cuboid into the shape of a man
+tc-multi-choice-1058498242-2efc5a,attribute_change,A,C,False,4,C. changing from a cuboid into a sphere
+tc-multi-choice-1058498242-19d6c4,attribute_change,B,C,False,4,C. a sphere
+tc-multi-choice-1082268005-3abbaa,attribute_change,A,B,False,3,B. disassembling and disappearing
+tc-multi-choice-1082268005-3848e9,attribute_change,C,A,False,3,A. it is spinning
+tc-multi-choice-1082268005-c2111a,attribute_change,C,A,False,3,A. it is disassembling and disappearing
+tc-multi-choice-1070711428-2acdb1,attribute_change,A,A,True,4,A. breaking and falling in water
+tc-multi-choice-1070711428-8ce954,attribute_change,A,C,False,4,C. becoming shorter
+tc-multi-choice-1070711428-5f8596,attribute_change,A,B,False,4,B. becoming shorter
+tc-multi-choice-1057447372-ecc951,attribute_change,B,A,False,3,A. turning darker
+tc-multi-choice-1057447372-17f53e,attribute_change,C,B,False,3,B. becoming darker
+tc-multi-choice-1057447372-e4bd24,attribute_change,C,A,False,3,A. remaining the same
+tc-multi-choice-1053334574-07ee36,attribute_change,D,B,False,4,B. shrinking into the center
+tc-multi-choice-1053334574-6ca761,attribute_change,C,D,False,4,D. contracting towards the center
+tc-multi-choice-1053334574-f3beb2,attribute_change,C,B,False,3,B. contracting into the center
+tc-multi-choice-1016172301-e85b05,attribute_change,A,A,True,3,A. being constructed
+tc-multi-choice-1016172301-aa25c7,attribute_change,C,C,True,3,C. being constructed
+tc-multi-choice-1016172301-a98158,attribute_change,B,B,True,3,B. being constructed
+tc-multi-choice-1084736389-91a2a2,attribute_change,B,A,False,4,A. Aging
+tc-multi-choice-1084736389-c8f381,attribute_change,A,B,False,4,B. It is aging
+tc-multi-choice-1084736389-55c4a3,attribute_change,D,A,False,4,A. Human
+tc-multi-choice-1054494542-c671f4,attribute_change,B,B,True,4,B. changing from pink to blue
+tc-multi-choice-1054494542-d4734a,attribute_change,D,A,False,4,A. turning green
+tc-multi-choice-1054494542-475798,attribute_change,D,A,False,4,A. changing from green to pink
+tc-multi-choice-1055194940-95a34d,attribute_change,C,C,True,4,C. transforming from pupa into butterfly
+tc-multi-choice-1055194940-4fb883,attribute_change,C,C,True,4,C. butterfly
+tc-multi-choice-1055194940-477ef9,attribute_change,D,D,True,4,D. transforming from pupa into butterfly
+tc-multi-choice-1079384099-d1e96a,attribute_change,A,A,True,4,A. It is transforming from a white square into the shape of a flower
+tc-multi-choice-1079384099-9bec46,attribute_change,A,D,False,4,D. A square
+tc-multi-choice-1079384099-800aa6,attribute_change,D,D,True,4,D. From square to flower
+tc-multi-choice-1099811331-6d96a3,attribute_change,C,C,True,4,C. gradually appearing
+tc-multi-choice-1099811331-ab0aee,attribute_change,C,C,True,4,C. gradually appearing
+tc-multi-choice-1099811331-ff39f5,attribute_change,A,C,False,4,C. gradually disappearing
+tc-multi-choice-1093340469-12f963,attribute_change,C,A,False,3,A. staying the same brightness
+tc-multi-choice-1093340469-584546,attribute_change,A,B,False,3,B. brightening
+tc-multi-choice-1093340469-8f3dff,attribute_change,C,A,False,3,A. staying unchanged
+tc-multi-choice-1059072773_1059718130_0-3cc8c3,order,C,A,False,3,A. Sun rising and then ice cream melting
+tc-multi-choice-1059072773_1059718130_0-bf93e0,order,A,B,False,3,B. Sun rising
+tc-multi-choice-1059072773_1059718130_0-758fb9,order,A,C,False,3,"C. Sun rising, ice cream melting"
+tc-multi-choice-1059072773_1059718130_1-e1d627,order,C,B,False,3,B. Sun rising and then ice cream melting
+tc-multi-choice-1059072773_1059718130_1-cb7fdf,order,B,A,False,3,A. Sun rising
+tc-multi-choice-1059072773_1059718130_1-ebc1fb,order,A,B,False,3,"B. Sun rising, ice cream melting"
+tc-multi-choice-1059072773_1059718130_2-e1d627,order,B,B,True,3,B. Sun rising and then ice cream melting
+tc-multi-choice-1059072773_1059718130_2-bf93e0,order,B,B,True,3,B. Sun rising
+tc-multi-choice-1059072773_1059718130_2-0ab178,order,A,A,True,3,"A. Sun rising, ice cream melting"
+tc-multi-choice-1024867412_1034049020_0-f4a793,order,A,B,False,3,"B. A girl is walking on the street, then a dog is driving"
+tc-multi-choice-1024867412_1034049020_0-421257,order,B,C,False,3,C. A girl is walking on the street
+tc-multi-choice-1024867412_1034049020_0-60335e,order,A,B,False,2,"B. A girl is walking on the street, followed by a dog driving"
+tc-multi-choice-1024867412_1034049020_1-72c6fa,order,A,B,False,3,"B. A girl is walking on the street, then a dog is driving"
+tc-multi-choice-1024867412_1034049020_1-ee921f,order,A,B,False,3,B. A girl is walking on the street
+tc-multi-choice-1024867412_1034049020_1-5fa1f8,order,A,B,False,3,"B. A girl is walking on the street, followed by a dog driving"
+tc-multi-choice-1024867412_1034049020_2-102f83,order,A,B,False,3,B. A girl is walking on the street while a dog is simultaneously driving
+tc-multi-choice-1024867412_1034049020_2-be370f,order,A,A,True,3,A. A girl is walking on the street
+tc-multi-choice-1024867412_1034049020_2-836148,order,A,B,False,2,B. A girl is walking on the street while a dog is driving at the same time
+tc-multi-choice-1096238125_1098970151_0-2d63bc,order,B,C,False,3,C. A cat is licking its paw and then two people are lifting weights
+tc-multi-choice-1096238125_1098970151_0-3b8fe4,order,C,A,False,3,A. A cat is licking its paw
+tc-multi-choice-1096238125_1098970151_0-a18cc9,order,A,C,False,3,C. A cat is licking its paw followed by two people lifting weights
+tc-multi-choice-1096238125_1098970151_1-68133c,order,B,B,True,3,B. Two people are lifting weights and then a cat is licking its paw
+tc-multi-choice-1096238125_1098970151_1-0806a2,order,A,C,False,3,C. A cat is licking its paw
+tc-multi-choice-1096238125_1098970151_1-89ee87,order,A,C,False,3,C. A cat is licking its paw followed by two people lifting weights
+tc-multi-choice-1096238125_1098970151_2-1eb858,order,B,C,False,3,"C. The events are happening simultaneously, there is no specific order"
+tc-multi-choice-1096238125_1098970151_2-0806a2,order,C,C,True,3,C. A cat is licking its paw
+tc-multi-choice-1096238125_1098970151_2-a18cc9,order,C,C,True,3,C. A cat is licking its paw followed by two people lifting weights
+tc-multi-choice-1069717165_1041584314_0-75ac2d,order,C,B,False,3,"B. First, a man is showing different expressions; then, a woman is showing different expressions."
+tc-multi-choice-1069717165_1041584314_0-e20b06,order,C,A,False,3,"A. The man presents his expressions first, followed by the woman."
+tc-multi-choice-1069717165_1041584314_0-0cd311,order,B,C,False,3,C. The woman showing different expressions
+tc-multi-choice-1069717165_1041584314_1-ff17ae,order,B,B,True,3,"B. First, a woman is showing different expressions; then, a man is showing different expressions."
+tc-multi-choice-1069717165_1041584314_1-8c92df,order,C,B,False,3,"B. The man presents his expressions first, followed by the woman."
+tc-multi-choice-1069717165_1041584314_1-bc0808,order,B,B,True,3,B. The woman showing different expressions
+tc-multi-choice-1069717165_1041584314_2-f03637,order,C,C,True,3,"C. First, a man is showing different expressions; then, a woman is showing different expressions."
+tc-multi-choice-1069717165_1041584314_2-e20b06,order,A,A,True,3,"A. The man presents his expressions first, followed by the woman."
+tc-multi-choice-1069717165_1041584314_2-1d2641,order,C,C,True,3,C. The man showing different expressions
+tc-multi-choice-1055413730_1055973887_0-855b02,order,C,B,False,3,"B. The earth is spinning, then the fire ball is expanding"
+tc-multi-choice-1055413730_1055973887_0-7dfa77,order,A,B,False,3,B. The fire ball is expanding
+tc-multi-choice-1055413730_1055973887_0-a3cb07,order,C,B,False,3,B. The fire ball is expanding
+tc-multi-choice-1055413730_1055973887_1-855b02,order,B,B,True,3,"B. The earth is spinning, then the fire ball is expanding"
+tc-multi-choice-1055413730_1055973887_1-464a04,order,A,A,True,3,A. The earth is spinning
+tc-multi-choice-1055413730_1055973887_1-adccaf,order,C,B,False,3,B. The earth is spinning
+tc-multi-choice-1055413730_1055973887_2-04ceb2,order,B,C,False,3,"C. The earth is spinning, then the fire ball is expanding"
+tc-multi-choice-1055413730_1055973887_2-b2f234,order,A,A,True,3,A. The fire ball is expanding
+tc-multi-choice-1055413730_1055973887_2-6420e1,order,B,A,False,3,A. The fire ball is expanding
+tc-multi-choice-1058907236_1021488277_0-3475de,order,C,B,False,3,B. A squirrel is foraging and then a person is picking up a pineapple
+tc-multi-choice-1058907236_1021488277_0-dc90b4,order,C,B,False,3,"B. First, a squirrel is foraging; then, a person is picking up a pineapple"
+tc-multi-choice-1058907236_1021488277_0-9c5cc1,order,B,C,False,3,C. A squirrel is foraging before a person picks up a pineapple
+tc-multi-choice-1058907236_1021488277_1-e6bc67,order,B,A,False,3,A. Both events are happening concurrently
+tc-multi-choice-1058907236_1021488277_1-7c1114,order,A,C,False,3,"C. First, a person is picking up a pineapple; then, a squirrel is foraging"
+tc-multi-choice-1058907236_1021488277_1-d50033,order,A,A,True,3,A. A squirrel is foraging before a person picks up a pineapple
+tc-multi-choice-1058907236_1021488277_2-aba96e,order,B,C,False,3,C. A squirrel is foraging and then a person is picking up a pineapple
+tc-multi-choice-1058907236_1021488277_2-bff755,order,C,B,False,3,"B. First, a squirrel is foraging; then, a person is picking up a pineapple"
+tc-multi-choice-1058907236_1021488277_2-9ae863,order,C,A,False,3,A. A squirrel is foraging before a person picks up a pineapple
+tc-multi-choice-1054717541_1047368344_0-bfb7bc,order,C,B,False,3,B. a person is kneading dough followed by a girl jumping into water
+tc-multi-choice-1054717541_1047368344_0-ee47b2,order,C,A,False,3,A. a person is kneading dough
+tc-multi-choice-1054717541_1047368344_0-d67011,order,A,B,False,3,B. a girl is jumping into water
+tc-multi-choice-1054717541_1047368344_1-8f20c6,order,A,B,False,3,B. a girl jumping into water followed by a person kneading dough
+tc-multi-choice-1054717541_1047368344_1-c164e7,order,B,B,True,3,B. a person is kneading dough
+tc-multi-choice-1054717541_1047368344_1-5112f0,order,B,A,False,3,A. a person is kneading dough
+tc-multi-choice-1054717541_1047368344_2-8f20c6,order,B,B,True,3,B. a girl jumping into water followed by a person kneading dough
+tc-multi-choice-1054717541_1047368344_2-393ac2,order,A,B,False,3,B. a person is kneading dough
+tc-multi-choice-1054717541_1047368344_2-20597a,order,C,C,True,3,C. a person is kneading dough
+tc-multi-choice-1089201973_1086820415_0-4ba0fe,order,B,C,False,3,C. A big wave is shown and then a person is kicking football
+tc-multi-choice-1089201973_1086820415_0-016130,order,B,A,False,3,A. A big wave is shown
+tc-multi-choice-1089201973_1086820415_0-9c4018,order,A,B,False,3,B. A big wave is shown
+tc-multi-choice-1089201973_1086820415_1-97c8b7,order,C,C,True,3,C. A person is kicking football and then a big wave is shown
+tc-multi-choice-1089201973_1086820415_1-ae5cc6,order,C,B,False,3,B. A big wave is shown
+tc-multi-choice-1089201973_1086820415_1-2f159d,order,C,A,False,3,A. A person is kicking football
+tc-multi-choice-1089201973_1086820415_2-12104c,order,A,C,False,3,C. A person is kicking football and then a big wave is shown
+tc-multi-choice-1089201973_1086820415_2-c6aa0d,order,A,A,True,3,A. A big wave is shown
+tc-multi-choice-1089201973_1086820415_2-2f159d,order,A,A,True,3,A. A person is kicking football
+tc-multi-choice-1080990179_1086820415_0-cc7bfc,order,A,C,False,3,C. An apple is drying out and then a big wave is shown
+tc-multi-choice-1080990179_1086820415_0-4d0360,order,B,C,False,3,C. An apple is drying out
+tc-multi-choice-1080990179_1086820415_0-955a66,order,A,C,False,3,C. A big wave is shown
+tc-multi-choice-1080990179_1086820415_1-a2097c,order,A,B,False,3,B. A big wave is shown and then an apple is drying out
+tc-multi-choice-1080990179_1086820415_1-eada03,order,B,B,True,3,B. An apple is drying out
+tc-multi-choice-1080990179_1086820415_1-5a20e3,order,B,B,True,3,B. A big wave is shown
+tc-multi-choice-1080990179_1086820415_2-cc7bfc,order,B,C,False,3,C. An apple is drying out and then a big wave is shown
+tc-multi-choice-1080990179_1086820415_2-896fd4,order,C,A,False,3,A. An apple is drying out
+tc-multi-choice-1080990179_1086820415_2-ff77b1,order,A,C,False,3,C. A big wave is shown
+tc-multi-choice-1067268403_1064645467_0-a99d74,order,C,B,False,3,B. A man doing exercise followed by wind turbines rotating
+tc-multi-choice-1067268403_1064645467_0-232718,order,A,B,False,3,B. Wind turbines are rotating
+tc-multi-choice-1067268403_1064645467_0-38d5bf,order,B,B,True,3,B. A man is doing exercise while wind turbines are rotating
+tc-multi-choice-1067268403_1064645467_1-176b6d,order,C,C,True,3,C. Wind turbines are rotating followed by a man doing exercise
+tc-multi-choice-1067268403_1064645467_1-95695d,order,A,A,True,3,A. Wind turbines are rotating
+tc-multi-choice-1067268403_1064645467_1-38d5bf,order,C,B,False,3,B. A man is doing exercise while wind turbines are rotating
+tc-multi-choice-1067268403_1064645467_2-176b6d,order,B,C,False,3,C. Wind turbines are rotating followed by a man doing exercise
+tc-multi-choice-1067268403_1064645467_2-9421e0,order,B,A,False,3,A. A man is doing exercise while wind turbines are rotating
+tc-multi-choice-1067268403_1064645467_2-4809fc,order,B,B,True,3,B. Wind turbines are rotating
+tc-multi-choice-1082268005_1063373449_0-ab039c,order,A,C,False,3,C. viruses are dissolving and then planet earth is assembling from toy bricks
+tc-multi-choice-1082268005_1063373449_0-e840d6,order,C,A,False,3,A. planet earth is assembling from toy bricks
+tc-multi-choice-1082268005_1063373449_0-d73c42,order,A,B,False,3,B. planet earth is assembling from toy bricks
+tc-multi-choice-1082268005_1063373449_1-d85c70,order,A,B,False,3,B. viruses are dissolving and then planet earth is assembling from toy bricks
+tc-multi-choice-1082268005_1063373449_1-e840d6,order,A,A,True,3,A. planet earth is assembling from toy bricks
+tc-multi-choice-1082268005_1063373449_1-d73c42,order,C,B,False,3,B. planet earth is assembling from toy bricks
+tc-multi-choice-1082268005_1063373449_2-3e0145,order,A,C,False,3,C. planet earth is assembling from toy bricks and then viruses are dissolving
+tc-multi-choice-1082268005_1063373449_2-4fd437,order,C,A,False,3,A. planet earth is assembling from toy bricks
+tc-multi-choice-1082268005_1063373449_2-3192b0,order,A,C,False,3,C. The events are happening simultaneously
+tc-multi-choice-1060403198_1049965795_0-5237c3,order,C,B,False,3,B. The tree is growing up and then a light bulb is lighting up
+tc-multi-choice-1060403198_1049965795_0-81b4ba,order,C,B,False,3,B. The tree is growing up and then a light bulb is lighting up
+tc-multi-choice-1060403198_1049965795_0-104565,order,B,C,False,3,C. The tree is growing up and then a light bulb is lighting up
+tc-multi-choice-1060403198_1049965795_1-c2f0a5,order,A,C,False,3,C. A light bulb is lighting up and then the tree is growing up
+tc-multi-choice-1060403198_1049965795_1-96db7f,order,B,A,False,3,A. Both events happen at the same time
+tc-multi-choice-1060403198_1049965795_1-104565,order,C,C,True,3,C. The tree is growing up and then a light bulb is lighting up
+tc-multi-choice-1060403198_1049965795_2-5237c3,order,A,B,False,3,B. The tree is growing up and then a light bulb is lighting up
+tc-multi-choice-1060403198_1049965795_2-81b4ba,order,A,B,False,3,B. The tree is growing up and then a light bulb is lighting up
+tc-multi-choice-1060403198_1049965795_2-6b060d,order,A,B,False,3,B. The tree is growing up and then a light bulb is lighting up
+tc-multi-choice-1091143117_1094219575_0-52a46e,order,C,B,False,3,"B. A flower is wilting first, then an eye is opening"
+tc-multi-choice-1091143117_1094219575_0-e1b49f,order,B,A,False,3,A. A flower is wilting
+tc-multi-choice-1091143117_1094219575_0-3c888c,order,A,B,False,3,B. A flower is wilting followed by an eye is opening
+tc-multi-choice-1091143117_1094219575_1-127f93,order,A,C,False,3,"C. A flower is wilting first, then an eye is opening"
+tc-multi-choice-1091143117_1094219575_1-a6537e,order,B,C,False,3,C. Both events happen at the same time
+tc-multi-choice-1091143117_1094219575_1-545de5,order,A,C,False,3,C. A flower is wilting followed by an eye is opening
+tc-multi-choice-1091143117_1094219575_2-127f93,order,C,C,True,3,"C. A flower is wilting first, then an eye is opening"
+tc-multi-choice-1091143117_1094219575_2-a6537e,order,A,C,False,3,C. Both events happen at the same time
+tc-multi-choice-1091143117_1094219575_2-ea4c71,order,A,B,False,3,B. An eye is opening followed by a flower is wilting
+tc-multi-choice-1086105089_1085910917_0-d04873,order,C,A,False,3,"A. First, a building is being constructed; then, a woman is drinking water."
+tc-multi-choice-1086105089_1085910917_0-4b58f5,order,B,C,False,3,C. A woman is drinking water happens before a building is being constructed.
+tc-multi-choice-1086105089_1085910917_0-74240d,order,C,A,False,3,"A. A building is being constructed comes first, followed by a woman drinking water."
+tc-multi-choice-1086105089_1085910917_1-553d8f,order,A,C,False,3,"C. First, a woman is drinking water; then, a building is being constructed."
+tc-multi-choice-1086105089_1085910917_1-74e311,order,A,B,False,3,B. A woman is drinking water happens before a building is being constructed.
+tc-multi-choice-1086105089_1085910917_1-e2d277,order,B,B,True,3,"B. A building is being constructed comes first, followed by a woman drinking water."
+tc-multi-choice-1086105089_1085910917_2-d04873,order,B,A,False,3,"A. First, a building is being constructed; then, a woman is drinking water."
+tc-multi-choice-1086105089_1085910917_2-d7ade1,order,B,C,False,3,C. A building is being constructed happens before a woman is drinking water.
+tc-multi-choice-1086105089_1085910917_2-74240d,order,B,A,False,3,"A. A building is being constructed comes first, followed by a woman drinking water."
+tc-multi-choice-1034736653_1043054206_0-72a6d4,order,B,C,False,3,"C. Cars racing, then women running"
+tc-multi-choice-1034736653_1043054206_0-922d8c,order,A,C,False,3,C. Women are running
+tc-multi-choice-1034736653_1043054206_0-ca5b4a,order,C,A,False,3,A. Cars are racing
+tc-multi-choice-1034736653_1043054206_1-b67f0d,order,B,B,True,3,"B. Women running, then cars racing"
+tc-multi-choice-1034736653_1043054206_1-922d8c,order,C,C,True,3,C. Women are running
+tc-multi-choice-1034736653_1043054206_1-ca5b4a,order,A,A,True,3,A. Cars are racing
+tc-multi-choice-1034736653_1043054206_2-d8d87e,order,C,C,True,3,"C. Cars racing, then women running"
+tc-multi-choice-1034736653_1043054206_2-922d8c,order,B,C,False,3,C. Women are running
+tc-multi-choice-1034736653_1043054206_2-1e7f6c,order,C,A,False,3,A. Cars are racing
+tc-multi-choice-1086423566_1094782389_0-c1e660,order,B,C,False,3,"C. Foods are added into a bowl, and then a dog is giving a high five to a woman"
+tc-multi-choice-1086423566_1094782389_0-51faf2,order,B,A,False,3,A. Foods are added into a bowl
+tc-multi-choice-1086423566_1094782389_0-ed2e3e,order,C,B,False,3,B. Foods are added into a bowl
+tc-multi-choice-1086423566_1094782389_1-c1e660,order,C,C,True,3,"C. Foods are added into a bowl, and then a dog is giving a high five to a woman"
+tc-multi-choice-1086423566_1094782389_1-301e2f,order,C,C,True,3,C. Foods are added into a bowl
+tc-multi-choice-1086423566_1094782389_1-d834c0,order,C,A,False,3,A. Foods are added into a bowl
+tc-multi-choice-1086423566_1094782389_2-c1e660,order,A,C,False,3,"C. Foods are added into a bowl, and then a dog is giving a high five to a woman"
+tc-multi-choice-1086423566_1094782389_2-301e2f,order,B,C,False,3,C. Foods are added into a bowl
+tc-multi-choice-1086423566_1094782389_2-ed2e3e,order,B,B,True,3,B. Foods are added into a bowl
+tc-multi-choice-1053758117_1055413730_0-9b36bb,order,B,C,False,3,C. The earth is spinning and then the digital brain is spinning.
+tc-multi-choice-1053758117_1055413730_0-15778c,order,B,C,False,3,C. The earth is spinning.
+tc-multi-choice-1053758117_1055413730_0-fc893e,order,B,B,True,3,B. The events are happening simultaneously
+tc-multi-choice-1053758117_1055413730_1-fbae8c,order,C,B,False,3,B. Both events occur at the same time
+tc-multi-choice-1053758117_1055413730_1-45cdfe,order,C,B,False,3,B. The earth is spinning.
+tc-multi-choice-1053758117_1055413730_1-bb3556,order,B,A,False,3,A. The events are happening simultaneously
+tc-multi-choice-1053758117_1055413730_2-e2acc6,order,C,C,True,3,C. The earth is spinning and then the digital brain is spinning.
+tc-multi-choice-1053758117_1055413730_2-512765,order,B,B,True,3,B. The earth is spinning.
+tc-multi-choice-1053758117_1055413730_2-bb3556,order,C,A,False,3,A. The events are happening simultaneously
+tc-multi-choice-1076877854_1073914229_0-b4be64,order,B,A,False,3,"A. trains are driving, then robotic arms are working"
+tc-multi-choice-1076877854_1073914229_0-cc456b,order,A,C,False,3,C. robotic arms are working
+tc-multi-choice-1076877854_1073914229_0-f796df,order,B,C,False,3,C. robotic arms are working
+tc-multi-choice-1076877854_1073914229_1-b4be64,order,C,A,False,3,"A. trains are driving, then robotic arms are working"
+tc-multi-choice-1076877854_1073914229_1-73c8f9,order,A,A,True,3,A. robotic arms are working
+tc-multi-choice-1076877854_1073914229_1-be5fd6,order,B,C,False,3,C. robotic arms are working
+tc-multi-choice-1076877854_1073914229_2-44bade,order,B,B,True,3,"B. trains are driving, then robotic arms are working"
+tc-multi-choice-1076877854_1073914229_2-beb13a,order,B,A,False,3,A. robotic arms are working
+tc-multi-choice-1076877854_1073914229_2-8361aa,order,A,A,True,3,A. robotic arms are working
+tc-multi-choice-1067268406_1067427023_0-f3a81e,order,B,B,True,3,B. a white car is driving while snow particles are melting simultaneously
+tc-multi-choice-1067268406_1067427023_0-d3c62f,order,B,C,False,3,C. snow particles are melting
+tc-multi-choice-1067268406_1067427023_0-5b038b,order,A,B,False,3,B. a white car is driving
+tc-multi-choice-1067268406_1067427023_1-92546a,order,A,C,False,3,C. a white car is driving while snow particles are melting simultaneously
+tc-multi-choice-1067268406_1067427023_1-5b7412,order,C,C,True,3,C. a white car is driving
+tc-multi-choice-1067268406_1067427023_1-cdf786,order,C,C,True,3,C. snow particles are melting
+tc-multi-choice-1067268406_1067427023_2-640526,order,B,C,False,3,"C. a white car is driving, then snow particles are melting"
+tc-multi-choice-1067268406_1067427023_2-e4ffec,order,B,B,True,3,B. snow particles are melting
+tc-multi-choice-1067268406_1067427023_2-0af9fb,order,A,C,False,3,C. a white car is driving while snow particles are melting simultaneously
+tc-multi-choice-1086286649-3467a5,action,C,B,False,4,B. Parked
+tc-multi-choice-1086286649-d316ec,action,A,A,True,4,A. Driving
+tc-multi-choice-1086286649-bd62f4,action,C,A,False,4,A. Firing
+tc-multi-choice-1086286649-73eae1,direction,B,B,True,3,B. Right to left
+tc-multi-choice-1086286649-db3af5,direction,D,A,False,4,A. The right side of screen
+tc-multi-choice-1086286649-979496,direction,D,C,False,4,C. From left to right
+tc-multi-choice-1086286649-b8dec0,speed,C,C,True,3,C. Slowly
+tc-multi-choice-1086286649-05e767,speed,B,B,True,3,B. Slow
+tc-multi-choice-1086286649-751139,speed,A,A,True,3,A. Slowly
+tc-multi-choice-1093041749-f94a0e,action,C,C,True,3,C. breathing fire
+tc-multi-choice-1093041749-400955,action,A,A,True,3,A. breathing fire
+tc-multi-choice-1093041749-505a2b,action,B,B,True,3,B. breathing fire
+tc-multi-choice-1093041749-088ab7,order,B,B,True,4,B. landing from the sky and then breathing fire
+tc-multi-choice-1093041749-cb87e9,order,A,A,True,4,A. landing from the sky
+tc-multi-choice-1093041749-6ec333,order,A,A,True,4,A. breathing fire
+tc-multi-choice-1076180768-016f55,action,C,C,True,4,C. drawing sword from sheath
+tc-multi-choice-1076180768-50c1e3,action,A,A,True,4,A. drawing sword from sheath
+tc-multi-choice-1076180768-e75a5e,action,C,C,True,4,C. drawing sword from sheath
+tc-multi-choice-3406661033-e63f8f,action,A,A,True,3,A. propelling himself forward in wheelchair
+tc-multi-choice-3406661033-736055,action,B,B,True,3,B. propelling himself forward in wheelchair
+tc-multi-choice-3406661033-9d5bcf,action,B,B,True,3,B. propelling himself forward in wheelchair
+tc-multi-choice-3406661033-2ae96d,order,B,D,False,4,D. The man stands up from the wheelchair and then hands the document to colleagues
+tc-multi-choice-3406661033-389c71,order,B,B,True,4,B. He propelled himself forward in wheelchair and then handed the document to colleagues.
+tc-multi-choice-3406661033-4727a8,order,C,B,False,4,B. Sitting down onto wheelchair
+tc-multi-choice-3406618583-099b35,action,D,C,False,4,C. ballet
+tc-multi-choice-3406618583-2d24e7,action,B,B,True,4,B. freestyle dance
+tc-multi-choice-3406618583-2cf700,action,A,A,True,4,A. freestyle dance
+tc-multi-choice-3406618583-de95d0,direction,B,A,False,4,A. panning left and right around the girl
+tc-multi-choice-3406618583-a70023,direction,A,C,False,4,C. staying still
+tc-multi-choice-3406618583-3c8ff9,direction,D,A,False,4,A. panning left and right
+tc-multi-choice-3405120819-7c01cd,action,B,B,True,3,B. shaping dough
+tc-multi-choice-3405120819-6ffe66,action,A,B,False,3,B. mixing dough with water
+tc-multi-choice-3405120819-f973d7,action,A,A,True,3,A. shaping dough
+tc-multi-choice-3405120819-93fae7,order,C,A,False,4,A. cutting dough and then shaping dough
+tc-multi-choice-3405120819-b2ebfa,order,A,A,True,4,A. shaping dough
+tc-multi-choice-3405120819-8261fb,order,A,C,False,4,C. the chef is tossing the dough in the air
+tc-multi-choice-3405088753-7a8d48,action,C,B,False,4,B. eating apple
+tc-multi-choice-3405088753-e9e542,action,C,A,False,4,A. reading a book
+tc-multi-choice-3405088753-c901c4,action,A,D,False,4,D. gardening
+tc-multi-choice-3405088753-f4dc78,order,B,C,False,3,C. saying something to the woman and then packing up the bread for the woman
+tc-multi-choice-3405088753-63a060,order,A,B,False,3,B. saying something to the woman
+tc-multi-choice-3405088753-335ddd,order,C,B,False,3,B. packing up the bread for the woman
+tc-multi-choice-3401191309-4ddaea,action,B,B,True,3,B. taking off prosthetic running blade
+tc-multi-choice-3401191309-0738fe,action,A,B,False,3,B. putting on prosthetic running blade
+tc-multi-choice-3401191309-75ba39,action,A,C,False,3,C. putting on prosthetic running blade
+tc-multi-choice-21218935-3c81a7,action,A,A,True,3,A. exercising
+tc-multi-choice-21218935-ff7b3d,action,C,C,True,3,C. exercising
+tc-multi-choice-21218935-9c4085,action,A,A,True,3,A. exercising
+tc-multi-choice-21218935-8257f7,order,A,B,False,4,B. doing push ups and then frowning at the camera
+tc-multi-choice-21218935-34022a,order,A,A,True,4,A. doing push ups and then smiling at the camera
+tc-multi-choice-21218935-14e7cc,order,C,D,False,4,D. smiling at the camera and then doing push ups
+tc-multi-choice-5395244-54ce02,action,D,D,True,4,D. walking across the pebble creek
+tc-multi-choice-5395244-6b5eae,action,C,C,True,4,C. walking across it
+tc-multi-choice-5395244-0512b0,action,A,B,False,4,B. canoeing across the pebble creek
+tc-multi-choice-1037628617-a4b927,action,B,C,False,3,C. Tapping a touchpad and scrolling with two fingers
+tc-multi-choice-1037628617-d1d751,action,C,A,False,3,A. Tapping a touchpad and scrolling with two fingers
+tc-multi-choice-1037628617-35fefc,action,B,A,False,3,A. Pressing a keyboard key and rotating a jog dial
+tc-multi-choice-1066801717-8a060f,action,B,B,True,3,B. arranging bouquet of daffodils
+tc-multi-choice-1066801717-56385f,action,B,B,True,3,B. arranging bouquet of daffodils
+tc-multi-choice-1066801717-6350fe,action,A,B,False,3,B. watering bouquet of daffodils
+tc-multi-choice-1088428381-f1c843,action,B,C,False,4,C. wrapping a gift box
+tc-multi-choice-1088428381-8cdc78,action,C,A,False,4,A. wrapping a gift box
+tc-multi-choice-1088428381-51a543,action,D,C,False,4,C. wrapping a gift box
+tc-multi-choice-1069593640-8a0dab,action,C,A,False,3,A. drying hair with a towel
+tc-multi-choice-1069593640-86b814,action,A,B,False,3,B. drying hair with a towel
+tc-multi-choice-1069593640-d7abb0,action,A,B,False,3,B. drying hair with a towel
+tc-multi-choice-8307961-8aa923,order,B,B,True,3,B. Chatting with a woman while walking and then showing something on his tablet to a woman
+tc-multi-choice-8307961-91c232,order,A,A,True,3,A. Chatting with a woman while walking and then showing something on his tablet to a woman
+tc-multi-choice-8307961-5c3b4a,order,A,B,False,3,B. Showing something on his tablet to a woman
+tc-multi-choice-15439453-06ecff,action,D,D,True,4,D. Tango dancing and playing saxophone
+tc-multi-choice-15439453-e93760,action,B,B,True,4,B. Tango dancing and playing saxophone
+tc-multi-choice-15439453-b6d715,action,C,A,False,3,A. A boy
+tc-multi-choice-1107947873-3f3ba1,action,B,A,False,3,A. writing a prescription
+tc-multi-choice-1107947873-782e2c,action,A,B,False,3,B. checking vitals
+tc-multi-choice-1107947873-922a25,action,B,A,False,3,A. writing a prescription
+tc-multi-choice-1081194848-eea88e,action,C,C,True,4,C. teaching children how to dissect a frog
+tc-multi-choice-1081194848-2e96aa,action,A,D,False,4,D. catch a frog
+tc-multi-choice-1081194848-df661b,action,B,B,True,4,B. dissect a frog
+tc-multi-choice-1091526823-c232bb,action,C,C,True,4,C. turning over pages of a book
+tc-multi-choice-1091526823-6724f1,action,D,D,True,4,D. turning over pages of a book
+tc-multi-choice-1091526823-ab9f5d,action,D,D,True,4,D. turning over pages of a book
+tc-multi-choice-26631100-982231,order,B,C,False,3,"C. Two hands are holding the clay pot, then three hands are holding the clay pot"
+tc-multi-choice-26631100-a0b11b,order,A,B,False,3,B. One hand is holding the clay pot
+tc-multi-choice-26631100-203491,order,A,A,True,3,A. Two hands are holding the clay pot
+tc-multi-choice-1104663381-8db909,action,B,B,True,3,B. stretching a pizza dough
+tc-multi-choice-1104663381-06d0b3,action,B,B,True,3,B. stretching a pizza dough
+tc-multi-choice-1104663381-1e6398,action,B,B,True,3,B. stretching a pizza dough
+tc-multi-choice-1104663381-751b98,direction,A,B,False,3,B. clockwise
+tc-multi-choice-1104663381-7e0e8b,direction,C,B,False,4,B. rotating clockwise
+tc-multi-choice-1104663381-b579f5,direction,C,A,False,3,A. clockwise
+tc-multi-choice-22100041-6fa2fc,action,C,C,True,4,C. doing an invitation gesture
+tc-multi-choice-22100041-e3f0e6,action,D,B,False,4,B. pointing towards something
+tc-multi-choice-22100041-7ffab0,action,B,B,True,4,B. doing an invitation gesture
+tc-multi-choice-1103623921-59547e,action,A,A,True,3,A. playing pool
+tc-multi-choice-1103623921-cc6dc9,action,C,C,True,3,C. playing pool
+tc-multi-choice-1103623921-e9ec31,action,B,B,True,3,B. playing pool
+tc-multi-choice-1103623921-e57c1b,speed,C,C,True,4,C. normal speed
+tc-multi-choice-1103623921-5ceb75,speed,B,B,True,3,B. Normally
+tc-multi-choice-1103623921-9eef25,speed,C,C,True,4,C. Normal pace
+tc-multi-choice-1093338031-cd3c10,action,D,A,False,4,A. click a computer screen
+tc-multi-choice-1093338031-cf2658,action,D,B,False,4,B. clean a computer screen
+tc-multi-choice-1093338031-18ce89,action,A,A,True,4,A. Attempting to punch a computer screen
+tc-multi-choice-1064310466-3e6252,action,D,B,False,4,B. planting cocoa seeds
+tc-multi-choice-1064310466-965033,action,C,B,False,4,B. watering cocoa seeds
+tc-multi-choice-1064310466-165a57,action,D,B,False,4,B. watering cocoa seeds
+tc-multi-choice-1088497853-3a4265,direction,B,C,False,4,C. rightwards
+tc-multi-choice-1088497853-028772,direction,B,A,False,4,A. rightwards
+tc-multi-choice-1088497853-9d0ed7,direction,C,C,True,4,C. flying upwards
+tc-multi-choice-1106087175-32737f,action,B,D,False,4,D. tying shoelaces on a white sneaker
+tc-multi-choice-1106087175-9ccd1b,action,A,C,False,4,C. tying shoelaces on a white sneaker
+tc-multi-choice-1106087175-f409d5,action,A,D,False,4,D. tying shoelaces on a white sneaker
+tc-multi-choice-13324343-e03149,order,B,B,True,4,B. Man tying his shoelaces and then gliding on the skateboard
+tc-multi-choice-13324343-f06f1d,order,C,D,False,4,D. gliding on the skateboard and then tying his shoelaces
+tc-multi-choice-13324343-185fcb,order,B,B,True,4,B. tying his shoelaces and then gliding on the skateboard
+tc-multi-choice-1083624811-8ff38f,action,B,B,True,4,B. performing alternating leg lift plank
+tc-multi-choice-1083624811-e1541e,action,C,B,False,4,B. performing a traditional plank hold
+tc-multi-choice-1083624811-0db37c,action,A,C,False,4,C. performing a traditional plank hold
+tc-multi-choice-1014976360-944d18,order,D,D,True,4,D. looking at his phone and then taking off his glasses
+tc-multi-choice-1014976360-8f5bff,order,A,C,False,3,C. putting on his glasses
+tc-multi-choice-1014976360-8344a8,order,A,B,False,3,B. putting on his glasses
+tc-multi-choice-18416608-f66b49,order,C,C,True,3,"C. sampling water in a bottle first, then operating her tablet"
+tc-multi-choice-18416608-52ce01,order,A,A,True,3,A. sampling water in a bottle
+tc-multi-choice-18416608-c2478a,order,C,B,False,3,B. the actions are performed simultaneously
+tc-multi-choice-1061351290-270377,order,D,D,True,4,D. touching her pregnant belly and then measuring her belly with a measuring tape
+tc-multi-choice-1061351290-adf8d9,order,D,D,True,4,D. touching her pregnant belly and then measuring her belly with a measuring tape
+tc-multi-choice-1061351290-3721e8,order,B,B,True,4,B. touching her pregnant belly and then measuring her belly with a measuring tape
+tc-multi-choice-1066238617-a5f937,action,B,A,False,3,A. dancing
+tc-multi-choice-1066238617-f5d70e,action,B,C,False,3,C. swimming
+tc-multi-choice-1066238617-bd5f2a,action,B,A,False,3,A. playing chess
+tc-multi-choice-1072000366-409aba,action,A,A,True,4,A. elbowing each other
+tc-multi-choice-1072000366-93a942,action,D,C,False,4,C. giving high five to each other
+tc-multi-choice-1072000366-19f13f,action,D,C,False,4,C. giving high five to each other
+tc-multi-choice-1065272113-3d7472,action,C,A,False,3,A. taking her blood pressure
+tc-multi-choice-1065272113-abf2c5,action,C,C,True,3,C. giving an injection
+tc-multi-choice-1065272113-67292f,action,B,A,False,3,A. writing a prescription
+tc-multi-choice-1072971926-c7d5f8,action,A,A,True,4,A. opening the pizza box
+tc-multi-choice-1072971926-c90820,action,D,D,True,4,D. opening the pizza box
+tc-multi-choice-1072971926-769849,action,A,A,True,4,A. opening the pizza box
+tc-multi-choice-3399348431-c0fdde,action,B,B,True,3,B. squeezing it into a bowl of vegetables
+tc-multi-choice-3399348431-0af459,action,B,B,True,3,B. squeezing the sauce into a bowl of vegetables
+tc-multi-choice-3399348431-9226fa,action,A,B,False,3,B. dipping vegetables in it
+tc-multi-choice-1025137214-85893e,action,B,B,True,3,B. smoking cigarette
+tc-multi-choice-1025137214-8475c3,action,B,B,True,3,B. smoking cigarette
+tc-multi-choice-1025137214-6c1f57,action,B,B,True,3,B. smoking cigarette
+tc-multi-choice-1033101626-1aa22a,action,C,A,False,3,A. cooking
+tc-multi-choice-1033101626-3a4e21,action,C,C,True,3,C. playing instrument
+tc-multi-choice-1033101626-dccec2,action,C,A,False,3,A. walking
+tc-multi-choice-9537677-ca2901,action,C,A,False,4,A. reading a book
+tc-multi-choice-9537677-82cb97,action,A,A,True,4,A. playing tablet
+tc-multi-choice-9537677-fbec49,action,B,B,True,4,B. playing tablet
+tc-multi-choice-1077388994-c29b38,action,C,C,True,3,C. patting the baby
+tc-multi-choice-1077388994-a3ae85,action,C,B,False,3,B. gardening
+tc-multi-choice-1077388994-83a24f,action,C,C,True,3,C. patting the baby
+tc-multi-choice-1037531786-b56213,action,C,C,True,4,C. boxing
+tc-multi-choice-1037531786-afd8fb,action,C,A,False,4,A. swimming
+tc-multi-choice-1037531786-93316f,action,C,A,False,4,A. basketball
+tc-multi-choice-1077275024-a3970b,action,C,B,False,3,B. Dancing with a man playing ukulele
+tc-multi-choice-1077275024-36e4aa,action,C,A,False,3,A. Sitting and watching a man play the ukulele
+tc-multi-choice-1077275024-25714f,action,C,C,True,3,C. Clapping hands for a man playing ukulele
+tc-multi-choice-1107180099-27e506,action,C,C,True,4,C. dancing
+tc-multi-choice-1107180099-c7c776,action,C,A,False,4,A. swimming
+tc-multi-choice-1107180099-eb967e,action,B,B,True,4,B. dancing
+tc-multi-choice-1049434159-149196,action,B,A,False,3,A. cooking dinner
+tc-multi-choice-1049434159-e9efa5,action,B,A,False,3,A. hiking
+tc-multi-choice-1049434159-01a3d0,action,B,B,True,3,B. playing video games
+tc-multi-choice-3402234027-ac721f,action,C,B,False,3,B. playing with a toy
+tc-multi-choice-3402234027-1dee67,action,C,B,False,3,B. climbing a tree
+tc-multi-choice-3402234027-d695c3,action,C,A,False,3,A. running on the ground
+tc-multi-choice-1056491306-43ad6c,action,C,C,True,4,C. taking a seat on subway
+tc-multi-choice-1056491306-d1f905,action,C,A,False,4,A. talking
+tc-multi-choice-1056491306-ff2fa3,action,C,C,True,4,C. taking a seat on subway
+tc-multi-choice-1012085909-4eeedb,action,C,A,False,3,A. rolling boats on the lake
+tc-multi-choice-1012085909-78c733,action,C,A,False,3,A. running
+tc-multi-choice-1012085909-13d78a,action,C,B,False,3,B. playing basketball
+tc-multi-choice-1079406734-37b7ab,action,C,C,True,4,C. washing the car
+tc-multi-choice-1079406734-f2e041,action,C,A,False,4,A. feeding a dog
+tc-multi-choice-1079406734-f140a0,action,C,C,True,4,C. washing the car
+tc-multi-choice-1022115337-3e1fff,order,A,B,False,3,B. sending an air kiss and then dancing
+tc-multi-choice-1022115337-e72abc,order,A,C,False,2,C. Both events happen at the same time
+tc-multi-choice-1022115337-6db3a1,order,B,C,False,2,C. Both events happen at the same time
+tc-multi-choice-1071214909-26f281,action,C,A,False,4,A. carving a design
+tc-multi-choice-1071214909-9659c5,action,A,A,True,4,A. drawing a cuttling line on a wood surface
+tc-multi-choice-1071214909-bc3d11,action,A,C,False,4,C. carving a pattern on a wood surface
+tc-multi-choice-1092065543-13894e,action,B,A,False,4,A. eating
+tc-multi-choice-1092065543-88be43,action,C,A,False,4,A. cooking
+tc-multi-choice-1092065543-194ee9,action,C,D,False,4,D. playing guitar
+tc-multi-choice-1017063703-00dead,action,B,B,True,4,B. decorating cakes
+tc-multi-choice-1017063703-fe1615,action,B,B,True,4,B. decorating cakes
+tc-multi-choice-1017063703-fde753,action,B,B,True,4,B. decorating cakes
+tc-multi-choice-1055022287-9697c3,action,C,C,True,3,C. cleaning a swimming pool
+tc-multi-choice-1055022287-dad85a,action,C,C,True,3,C. cleaning a swimming pool
+tc-multi-choice-1055022287-4c35fb,action,C,A,False,3,A. reading
+tc-multi-choice-1094259081-795058,action,C,B,False,4,B. listening to music using VR
+tc-multi-choice-1094259081-604074,action,C,C,True,4,C. playing VR shooting game
+tc-multi-choice-1094259081-006748,action,C,B,False,4,B. listening to music using VR
+tc-multi-choice-1022260408-40c998,action,C,C,True,3,C. eating food
+tc-multi-choice-1022260408-850bb4,action,C,B,False,3,B. cleaning itself
+tc-multi-choice-1022260408-fc3e43,action,C,A,False,3,A. climbing a tree
+tc-multi-choice-1089810969-31a514,action,A,A,True,4,A. she runs towards her and hugs her
+tc-multi-choice-1089810969-50f4a8,action,A,A,True,4,A. she runs towards a woman and hugs her
+tc-multi-choice-1089810969-08d898,action,A,A,True,4,A. she runs towards a woman and hugs her
+tc-multi-choice-6165731-e4cd6f,action,C,A,False,3,A. observing quietly on the experiment
+tc-multi-choice-6165731-71d4a7,action,C,A,False,3,A. excited and motivated
+tc-multi-choice-6165731-e7af2a,action,C,C,True,3,C. confused and frustrated
+tc-multi-choice-1111469465-ae46e6,action,C,C,True,4,C. raising his arm to look at the watch looking anxious
+tc-multi-choice-1111469465-74f0c1,action,C,C,True,4,C. raising his arm to look at the watch looking anxious
+tc-multi-choice-1111469465-bd7f95,action,C,C,True,4,C. raising his arm to look at the watch looking anxious
+tc-multi-choice-1050000214-0ea516,action,C,C,True,4,C. Water jumping
+tc-multi-choice-1050000214-f6fb93,action,D,D,True,4,D. Water jumping
+tc-multi-choice-1050000214-ce4375,action,D,A,False,4,A. Reading
+tc-multi-choice-27537016-714b03,order,A,B,False,4,B. pulling back inside the car then showing off his car key
+tc-multi-choice-27537016-bcbd3d,order,A,B,False,4,"B. pulling back inside the car, showing off his car key"
+tc-multi-choice-27537016-985c3d,order,A,B,False,4,"B. pulling back inside the car, showing off his car key"

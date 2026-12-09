@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# results are committed deliberately; figures are regenerable
+results/figures/
+
+# never, under any circumstances
+data/internal*
+data/**/*.mp4
+data/**/*.avi
+*.pt
+*.safetensors
+
+# archives
+*.tar.gz
+*.zip

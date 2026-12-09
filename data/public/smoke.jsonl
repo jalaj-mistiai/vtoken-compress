@@ -1,0 +1,40 @@
+{"sample_id": "smoke001", "video_path": "clip01.mp4", "question": "is a person on the ladder?", "answer": "no", "qtype": "object"}
+{"sample_id": "smoke002", "video_path": "clip02.mp4", "question": "is anyone wearing a hard hat?", "answer": "yes", "qtype": "object"}
+{"sample_id": "smoke003", "video_path": "clip03.mp4", "question": "is a person on the ladder?", "answer": "no", "qtype": "object"}
+{"sample_id": "smoke004", "video_path": "clip04.mp4", "question": "is anyone wearing a hard hat?", "answer": "yes", "qtype": "object"}
+{"sample_id": "smoke005", "video_path": "clip05.mp4", "question": "is anyone wearing a hard hat?", "answer": "yes", "qtype": "object"}
+{"sample_id": "smoke006", "video_path": "clip06.mp4", "question": "is anyone wearing a hard hat?", "answer": "yes", "qtype": "object"}
+{"sample_id": "smoke007", "video_path": "clip00.mp4", "question": "is a person on the ladder?", "answer": "no", "qtype": "object"}
+{"sample_id": "smoke008", "video_path": "clip01.mp4", "question": "is anyone wearing a hard hat?", "answer": "yes", "qtype": "object"}
+{"sample_id": "smoke009", "video_path": "clip02.mp4", "question": "is anyone wearing a hard hat?", "answer": "yes", "qtype": "object"}
+{"sample_id": "smoke010", "video_path": "clip03.mp4", "question": "is anyone wearing a hard hat?", "answer": "yes", "qtype": "object"}
+{"sample_id": "smoke011", "video_path": "clip04.mp4", "question": "how many people enter the bay?", "answer": "3", "qtype": "count"}
+{"sample_id": "smoke012", "video_path": "clip05.mp4", "question": "how many forklifts are visible?", "answer": "2", "qtype": "count"}
+{"sample_id": "smoke013", "video_path": "clip06.mp4", "question": "how many forklifts are visible?", "answer": "2", "qtype": "count"}
+{"sample_id": "smoke014", "video_path": "clip00.mp4", "question": "how many people enter the bay?", "answer": "3", "qtype": "count"}
+{"sample_id": "smoke015", "video_path": "clip01.mp4", "question": "how many people enter the bay?", "answer": "3", "qtype": "count"}
+{"sample_id": "smoke016", "video_path": "clip02.mp4", "question": "how many people enter the bay?", "answer": "3", "qtype": "count"}
+{"sample_id": "smoke017", "video_path": "clip03.mp4", "question": "how many forklifts are visible?", "answer": "2", "qtype": "count"}
+{"sample_id": "smoke018", "video_path": "clip04.mp4", "question": "how many people enter the bay?", "answer": "3", "qtype": "count"}
+{"sample_id": "smoke019", "video_path": "clip05.mp4", "question": "how many people enter the bay?", "answer": "3", "qtype": "count"}
+{"sample_id": "smoke020", "video_path": "clip06.mp4", "question": "how many people enter the bay?", "answer": "3", "qtype": "count"}
+{"sample_id": "smoke021", "video_path": "clip00.mp4", "question": "is the forklift left of the pallet?", "answer": "no", "qtype": "spatial"}
+{"sample_id": "smoke022", "video_path": "clip01.mp4", "question": "is the worker inside the zone?", "answer": "yes", "qtype": "spatial"}
+{"sample_id": "smoke023", "video_path": "clip02.mp4", "question": "is the forklift left of the pallet?", "answer": "no", "qtype": "spatial"}
+{"sample_id": "smoke024", "video_path": "clip03.mp4", "question": "is the forklift left of the pallet?", "answer": "no", "qtype": "spatial"}
+{"sample_id": "smoke025", "video_path": "clip04.mp4", "question": "is the forklift left of the pallet?", "answer": "no", "qtype": "spatial"}
+{"sample_id": "smoke026", "video_path": "clip05.mp4", "question": "is the forklift left of the pallet?", "answer": "no", "qtype": "spatial"}
+{"sample_id": "smoke027", "video_path": "clip06.mp4", "question": "is the worker inside the zone?", "answer": "yes", "qtype": "spatial"}
+{"sample_id": "smoke028", "video_path": "clip00.mp4", "question": "is the worker inside the zone?", "answer": "yes", "qtype": "spatial"}
+{"sample_id": "smoke029", "video_path": "clip01.mp4", "question": "is the forklift left of the pallet?", "answer": "no", "qtype": "spatial"}
+{"sample_id": "smoke030", "video_path": "clip02.mp4", "question": "is the forklift left of the pallet?", "answer": "no", "qtype": "spatial"}
+{"sample_id": "smoke031", "video_path": "clip03.mp4", "question": "does the worker leave after the forklift?", "answer": "no", "qtype": "temporal"}
+{"sample_id": "smoke032", "video_path": "clip04.mp4", "question": "does the truck arrive before the worker?", "answer": "yes", "qtype": "temporal"}
+{"sample_id": "smoke033", "video_path": "clip05.mp4", "question": "does the truck arrive before the worker?", "answer": "yes", "qtype": "temporal"}
+{"sample_id": "smoke034", "video_path": "clip06.mp4", "question": "does the truck arrive before the worker?", "answer": "yes", "qtype": "temporal"}
+{"sample_id": "smoke035", "video_path": "clip00.mp4", "question": "does the worker leave after the forklift?", "answer": "no", "qtype": "temporal"}
+{"sample_id": "smoke036", "video_path": "clip01.mp4", "question": "does the truck arrive before the worker?", "answer": "yes", "qtype": "temporal"}
+{"sample_id": "smoke037", "video_path": "clip02.mp4", "question": "does the truck arrive before the worker?", "answer": "yes", "qtype": "temporal"}
+{"sample_id": "smoke038", "video_path": "clip03.mp4", "question": "does the truck arrive before the worker?", "answer": "yes", "qtype": "temporal"}
+{"sample_id": "smoke039", "video_path": "clip04.mp4", "question": "does the truck arrive before the worker?", "answer": "yes", "qtype": "temporal"}
+{"sample_id": "smoke040", "video_path": "clip05.mp4", "question": "does the worker leave after the forklift?", "answer": "no", "qtype": "temporal"}
